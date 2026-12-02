@@ -7,7 +7,7 @@
         "driver": {
           "name": "QDJVM",
           "fullName": "Qodana for JVM",
-          "version": "263.8362",
+          "version": "263.8789",
           "rules": [],
           "taxa": [
             {
@@ -2049,7 +2049,7 @@
         "extensions": [
           {
             "name": "DevKit",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "ActionIsNotPreviewFriendly",
@@ -5903,7 +5903,7 @@
           },
           {
             "name": "JUnit",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "AssertEqualsCalledOnArray",
@@ -6459,7 +6459,7 @@
           },
           {
             "name": "Lombook Plugin",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "DeprecatedLombok",
@@ -6879,7 +6879,7 @@
           },
           {
             "name": "TestNG-J",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "ConvertJavadoc",
@@ -7231,7 +7231,7 @@
           },
           {
             "name": "XPathView",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "CheckNodeTest",
@@ -7549,7 +7549,7 @@
           },
           {
             "name": "com.intellij",
-            "version": "263.8362",
+            "version": "263.8789",
             "rules": [
               {
                 "id": "Annotator",
@@ -8513,7 +8513,7 @@
           },
           {
             "name": "com.intellij.gradle",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "AvoidApplyPluginMethod",
@@ -9069,7 +9069,7 @@
           },
           {
             "name": "com.intellij.java",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "AbsoluteAlignmentInUserInterface",
@@ -41158,7 +41158,7 @@
           },
           {
             "name": "com.intellij.java-i18n",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "DialogTitleCapitalization",
@@ -41442,7 +41442,7 @@
           },
           {
             "name": "com.intellij.modules.json",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "Json5StandardCompliance",
@@ -41658,7 +41658,7 @@
           },
           {
             "name": "com.intellij.platform.vcs",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "IgnoreFileDuplicateEntry",
@@ -41704,7 +41704,7 @@
           },
           {
             "name": "com.intellij.properties",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "AlphaUnsortedPropertiesFile",
@@ -41954,7 +41954,7 @@
           },
           {
             "name": "com.intellij.structuralSearch",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "SSBasedInspection",
@@ -42000,7 +42000,7 @@
           },
           {
             "name": "com.intellij.uiDesigner",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "BoundFieldAssignment",
@@ -42352,7 +42352,7 @@
           },
           {
             "name": "com.intellij.xml",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "CheckDtdRefs",
@@ -43248,7 +43248,7 @@
           },
           {
             "name": "org.editorconfig.editorconfigjetbrains",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "EditorConfigCharClassLetterRedundancy",
@@ -44246,7 +44246,7 @@
           },
           {
             "name": "org.intellij.groovy",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "ChangeToMethod",
@@ -48882,7 +48882,7 @@
           },
           {
             "name": "org.intellij.qodana",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "CyclomaticComplexityInspection",
@@ -49064,7 +49064,7 @@
           },
           {
             "name": "org.jetbrains.idea.maven",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "Maven4RedundantParentCoordinates",
@@ -49620,7 +49620,7 @@
           },
           {
             "name": "org.jetbrains.kotlin",
-            "version": "263.8362.0-IJ",
+            "version": "263.8789.0-IJ",
             "rules": [
               {
                 "id": "AddExplicitTargetToParameterAnnotation",
@@ -60240,7 +60240,7 @@
           },
           {
             "name": "org.jetbrains.plugins.javaFX",
-            "version": "263.8362.0",
+            "version": "263.8789.0",
             "rules": [
               {
                 "id": "JavaFxColorRgb",
@@ -60492,7 +60492,7 @@
       },
       "invocations": [
         {
-          "startTimeUtc": "2026-11-26T09:48:26.895106918Z",
+          "startTimeUtc": "2026-12-02T20:34:14.784819186Z",
           "exitCode": 0,
           "executionSuccessful": true
         }
@@ -60501,7 +60501,7 @@
       "versionControlProvenance": [
         {
           "repositoryUri": "https://github.com/UltiWebAlt/email-management-agent.git",
-          "revisionId": "da7bd2b0af482ac83b1de9fdeefe4433a422696a",
+          "revisionId": "5e37f72271c72b43d633c485c1316cd97cadfae5",
           "branch": "develop",
           "properties": {
             "repoUrl": "https://github.com/UltiWebAlt/email-management-agent.git",
@@ -60641,10 +60641,10 @@
         }
       ],
       "automationDetails": {
-        "id": "email-management-agent/qodana/2026-11-26",
-        "guid": "b40d5dc3-c584-4769-a0b6-686f4f147f65",
+        "id": "email-management-agent/qodana/2026-12-02",
+        "guid": "ae35917d-53a5-4c6c-9e28-adb3222748f5",
         "properties": {
-          "jobUrl": "https://github.com/UltiWebAlt/email-management-agent/actions/runs/45795276349",
+          "jobUrl": "https://github.com/UltiWebAlt/email-management-agent/actions/runs/46964617343",
           "analysisKind": "regular"
         }
       },
@@ -60653,6 +60653,122 @@
         "\n"
       ],
       "properties": {
+        "qodana.promo.results": [
+          {
+            "ruleId": "DuplicateExpressions",
+            "kind": "fail",
+            "level": "note",
+            "message": {
+              "text": "Multiple occurrences of 'candidate.followUpContent() == null || candidate.followUpContent().isBlank()'",
+              "markdown": "Multiple occurrences of `candidate.followUpContent() == null || candidate.followUpContent().isBlank()`"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "src/main/java/com/ultiweb/jobs/svc/dashboard/ResponseFollowUpSvc.java",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 98,
+                    "startColumn": 23,
+                    "charOffset": 4485,
+                    "charLength": 76,
+                    "snippet": {
+                      "text": "candidate.followUpContent() == null || candidate.followUpContent().isBlank()"
+                    },
+                    "sourceLanguage": "JAVA"
+                  },
+                  "contextRegion": {
+                    "startLine": 96,
+                    "startColumn": 1,
+                    "charOffset": 4351,
+                    "charLength": 376,
+                    "snippet": {
+                      "text": "\n\tprivate void sendFollowUp(final ResponseFollowUpCandidate candidate) throws IOException, MessagingException {\n\t\tfinal String body = candidate.followUpContent() == null || candidate.followUpContent().isBlank()\n\t\t\t\t? replyGenerator.generateFollowUp(candidate) : candidate.followUpContent();\n\t\tif (candidate.followUpContent() == null || candidate.followUpContent().isBlank()) {"
+                    },
+                    "sourceLanguage": "JAVA"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "email-management-agent.main",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "eaf401677eb6212f",
+              "equalIndicator/v1": "2d30ba3584f83ed5c66f921c6faec506a4af4c9c9089c917b0d6cc4b5731f750"
+            },
+            "properties": {
+              "ideaSeverity": "WEAK WARNING",
+              "qodanaSeverity": "Moderate",
+              "problemType": "REGULAR",
+              "tags": [
+                "JAVA"
+              ]
+            }
+          },
+          {
+            "ruleId": "DuplicateExpressions",
+            "kind": "fail",
+            "level": "note",
+            "message": {
+              "text": "Multiple occurrences of 'candidate.followUpContent() == null || candidate.followUpContent().isBlank()'",
+              "markdown": "Multiple occurrences of `candidate.followUpContent() == null || candidate.followUpContent().isBlank()`"
+            },
+            "locations": [
+              {
+                "physicalLocation": {
+                  "artifactLocation": {
+                    "uri": "src/main/java/com/ultiweb/jobs/svc/dashboard/ResponseFollowUpSvc.java",
+                    "uriBaseId": "SRCROOT"
+                  },
+                  "region": {
+                    "startLine": 100,
+                    "startColumn": 7,
+                    "charOffset": 4648,
+                    "charLength": 76,
+                    "snippet": {
+                      "text": "candidate.followUpContent() == null || candidate.followUpContent().isBlank()"
+                    },
+                    "sourceLanguage": "JAVA"
+                  },
+                  "contextRegion": {
+                    "startLine": 98,
+                    "startColumn": 1,
+                    "charOffset": 4463,
+                    "charLength": 351,
+                    "snippet": {
+                      "text": "\t\tfinal String body = candidate.followUpContent() == null || candidate.followUpContent().isBlank()\n\t\t\t\t? replyGenerator.generateFollowUp(candidate) : candidate.followUpContent();\n\t\tif (candidate.followUpContent() == null || candidate.followUpContent().isBlank()) {\n\t\t\trepository.storeFollowUpContent(candidate.positionId(), body, clock.instant());\n\t\t}"
+                    },
+                    "sourceLanguage": "JAVA"
+                  }
+                },
+                "logicalLocations": [
+                  {
+                    "fullyQualifiedName": "email-management-agent.main",
+                    "kind": "module"
+                  }
+                ]
+              }
+            ],
+            "partialFingerprints": {
+              "equalIndicator/v2": "18deba7642b9608d",
+              "equalIndicator/v1": "dacfdc3b138d56defc7e2d0dcc820ebe3689d429e8b8625c638ab8e3bfae6c9f"
+            },
+            "properties": {
+              "ideaSeverity": "WEAK WARNING",
+              "qodanaSeverity": "Moderate",
+              "problemType": "REGULAR",
+              "tags": [
+                "JAVA"
+              ]
+            }
+          }
+        ],
         "qodana.coverage.files.provided": false,
         "configProfile": "starter",
         "deviceId": "200820300000000-cfa1-6c85-fae0-4c3b3b9f9eb4",
