@@ -84,7 +84,8 @@ class GmailDraftSvcTest {
 				.thenReturn(new Message());
 
 		// when
-		final GmailSentMessage sent = service.sendReply(ACCOUNT, null, "to@example.com", "Job", "Body", "Follow Up", false);
+		final GmailSentMessage sent = service.sendReply(new SendReplyRequest(ACCOUNT, null, "to@example.com", "Job", "Body", "Follow Up",
+				false, null));
 
 		// then
 		assertEquals("draft-2", sent.draftId());
@@ -109,8 +110,8 @@ class GmailDraftSvcTest {
 				.thenReturn(new Message());
 
 		// when
-		final GmailSentMessage sent = service.sendReply(ACCOUNT, "draft-3", "to@example.com", "Re: Job", "Updated",
-				"Follow Up", true);
+		final GmailSentMessage sent = service.sendReply(new SendReplyRequest(ACCOUNT, "draft-3", "to@example.com", "Re: Job", "Updated",
+				"Follow Up", true, null));
 
 		// then
 		assertTrue(sent.labelApplied());
@@ -130,8 +131,8 @@ class GmailDraftSvcTest {
 				.thenThrow(new IOException("label service unavailable"));
 
 		// when
-		final GmailSentMessage sent = service.sendReply(ACCOUNT, "draft-4", "to@example.com", "Job", "Body",
-				"Follow Up", false);
+		final GmailSentMessage sent = service.sendReply(new SendReplyRequest(ACCOUNT, "draft-4", "to@example.com", "Job", "Body",
+				"Follow Up", false, null));
 
 		// then
 		assertEquals("sent-4", sent.messageId());
@@ -148,7 +149,8 @@ class GmailDraftSvcTest {
 
 		// when / then
 		assertThrows(IOException.class,
-				() -> service.sendReply(ACCOUNT, "draft-5", "to@example.com", "Job", "Body", null, false));
+				() -> service.sendReply(new SendReplyRequest(ACCOUNT, "draft-5", "to@example.com", "Job", "Body", null,
+				false, null)));
 	}
 
 	@Test
@@ -158,8 +160,8 @@ class GmailDraftSvcTest {
 				.thenReturn(new Message().setId("sent-6"));
 
 		// when
-		service.sendReply(ACCOUNT, "draft-6", "to@example.com", "Re: Job", "Body", null, false,
-				"<stable@example.invalid>");
+		service.sendReply(new SendReplyRequest(ACCOUNT, "draft-6", "to@example.com", "Re: Job", "Body", null,
+				false, "<stable@example.invalid>"));
 
 		// then
 		final var outgoing = org.mockito.ArgumentCaptor.forClass(Draft.class);

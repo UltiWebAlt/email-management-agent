@@ -13,6 +13,7 @@ import static org.mockito.Mockito.when;
 
 import com.ultiweb.jobs.svc.email.GmailDraftSvc;
 import com.ultiweb.jobs.svc.email.GmailSentMessage;
+import com.ultiweb.jobs.svc.email.SendReplyRequest;
 import com.ultiweb.jobs.svc.email.EmailWorkflowLabels;
 import com.ultiweb.jobs.svc.persistence.JobResponseRepository;
 import com.ultiweb.jobs.svc.persistence.ResponseCandidate;
@@ -288,8 +289,8 @@ class ResponsePreparationWorkflowSvcTest {
 					.thenReturn("draft-7");
 		}
 		final Instant sentAt = NOW.minusSeconds(2);
-		when(drafts.sendReply("owner@example.com", "draft-7", "pat@example.com", "Re: Architect opening",
-				"Reply", null, false, "<id@example.invalid>")).thenReturn(new GmailSentMessage("draft-7", "sent-7", "thread-7", sentAt, true));
+		when(drafts.sendReply(new SendReplyRequest("owner@example.com", "draft-7", "pat@example.com", "Re: Architect opening",
+				"Reply", null, false, "<id@example.invalid>"))).thenReturn(new GmailSentMessage("draft-7", "sent-7", "thread-7", sentAt, true));
 
 		// when / then
 		assertEquals(true, service(false, executor).send(7));
@@ -304,8 +305,8 @@ class ResponsePreparationWorkflowSvcTest {
 		final var candidate = new ResponseSendCandidate(7, "owner@example.com", "pat@example.com",
 				"Re: Architect opening", "Reply", "draft-7", "<id@example.invalid>", false);
 		when(repository.claimResponseForSending(eq(7L), eq(NOW), anyString(), eq(NOW.minusSeconds(300)))).thenReturn(Optional.of(candidate));
-		when(drafts.sendReply("owner@example.com", "draft-7", "owner@example.com", "Re: Architect opening",
-				"Reply", EmailWorkflowLabels.EMAIL_AGENT_TEST, true, "<id@example.invalid>"))
+		when(drafts.sendReply(new SendReplyRequest("owner@example.com", "draft-7", "owner@example.com", "Re: Architect opening",
+				"Reply", EmailWorkflowLabels.EMAIL_AGENT_TEST, true, "<id@example.invalid>")))
 				.thenReturn(new GmailSentMessage("draft-7", "sent-7", "thread-7", null, labelApplied));
 		final var service = new ResponsePreparationWorkflowSvc(repository, generator, drafts, executor,
 				Clock.fixed(NOW, ZoneOffset.UTC), false, false, events);
@@ -324,8 +325,8 @@ class ResponsePreparationWorkflowSvcTest {
 		final var candidate = new ResponseSendCandidate(7, "owner@example.com", "pat@example.com", null, "Reply", "draft-7", "<id@example.invalid>", false);
 		when(repository.claimResponseForSending(eq(7L), eq(NOW), anyString(), eq(NOW.minusSeconds(300)))).thenReturn(Optional.of(candidate));
 		final Exception failure = mimeFailure ? new javax.mail.MessagingException("Invalid MIME") : new IOException("Unavailable");
-		when(drafts.sendReply("owner@example.com", "draft-7", "pat@example.com", "Re: Architect job opportunity",
-				"Reply", null, false, "<id@example.invalid>")).thenThrow(failure);
+		when(drafts.sendReply(new SendReplyRequest("owner@example.com", "draft-7", "pat@example.com", "Re: Architect job opportunity",
+				"Reply", null, false, "<id@example.invalid>"))).thenThrow(failure);
 
 		// when / then
 		final Exception thrown = assertThrows(Exception.class, () -> service(false, executor).send(7));
@@ -351,8 +352,7 @@ class ResponsePreparationWorkflowSvcTest {
 		// when / then
 		assertEquals(true, service(false, executor).send(7));
 		verify(repository).markResponseSent(7, "draft-7", "sent-7", "thread-7", "SENT", NOW);
-		verify(drafts, never()).sendReply(anyString(), anyString(), anyString(), anyString(), anyString(),
-				any(), eq(false), anyString());
+		verify(drafts, never()).sendReply(any(SendReplyRequest.class));
 	}
 
 	@Test
@@ -368,8 +368,7 @@ class ResponsePreparationWorkflowSvcTest {
 		// when / then
 		assertEquals(false, service(false, executor).send(7));
 		verify(repository).markResponseSendUnconfirmed(7, NOW);
-		verify(drafts, never()).sendReply(anyString(), anyString(), anyString(), anyString(), anyString(),
-				any(), eq(false), anyString());
+		verify(drafts, never()).sendReply(any(SendReplyRequest.class));
 	}
 
 	@Test

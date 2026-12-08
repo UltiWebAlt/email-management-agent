@@ -57,16 +57,15 @@ public class GmailDraftSvc {
 		return draft.getId();
 	}
 
-	public GmailSentMessage sendReply(final String account, final String draftId, final String recipient,
-			final String subject, final String body, final String labelName, final boolean redirectDraft)
-			throws IOException, MessagingException {
-		return sendReply(account, draftId, recipient, subject, body, labelName, redirectDraft, null);
-	}
-
-	public GmailSentMessage sendReply(final String account, final String draftId, final String recipient,
-			final String subject, final String body, final String labelName, final boolean redirectDraft,
-			final String sendIdentifier)
-			throws IOException, MessagingException {
+	public GmailSentMessage sendReply(final SendReplyRequest request) throws IOException, MessagingException {
+		final String account = request.sourceAccount();
+		final String draftId = request.draftId();
+		final String recipient = request.recipient();
+		final String subject = request.subject();
+		final String body = request.body();
+		final String labelName = request.labelName();
+		final boolean redirectDraft = request.redirectDraft();
+		final String sendIdentifier = request.sendIdentifier();
 		final Gmail gmail = gmailFactory.create(List.of(GmailScopes.GMAIL_MODIFY), account);
 		String effectiveDraftId = draftId;
 		if (effectiveDraftId == null || effectiveDraftId.isBlank()) {

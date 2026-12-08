@@ -2,6 +2,7 @@ package com.ultiweb.jobs.svc.dashboard;
 
 import com.ultiweb.jobs.svc.email.GmailDraftSvc;
 import com.ultiweb.jobs.svc.email.GmailSentMessage;
+import com.ultiweb.jobs.svc.email.SendReplyRequest;
 import com.ultiweb.jobs.svc.email.EmailWorkflowLabels;
 import com.ultiweb.jobs.svc.persistence.JobResponseRepository;
 import com.ultiweb.jobs.svc.persistence.ResponseSelectionChange;
@@ -141,9 +142,10 @@ public class ResponsePreparationWorkflowSvc {
 			final String label = productionMode ? null : EmailWorkflowLabels.EMAIL_AGENT_TEST;
 			repository.markSendAttemptStarted(positionId, clock.instant());
 			attemptStarted = true;
-			final GmailSentMessage sent = gmailDraftSvc.sendReply(response.sourceAccount(), draftId,
-					recipient, replySubject(response.sourceSubject()), response.responseContent(), label, !productionMode,
-					response.sendIdentifier());
+			final GmailSentMessage sent = gmailDraftSvc.sendReply(
+					new SendReplyRequest(response.sourceAccount(), draftId, recipient,
+							replySubject(response.sourceSubject()), response.responseContent(), label, !productionMode,
+							response.sendIdentifier()));
 			repository.saveSendingDraftId(positionId, sent.draftId(), clock.instant());
 			final var sentAt = sent.sentAt() == null ? clock.instant() : sent.sentAt();
 			final String status = !productionMode && !sent.labelApplied() ? "SENT_LABEL_FAILED" : "SENT";
