@@ -1,0 +1,28 @@
+#:schema https://docs.cocogitto.io/cog-schema.json
+
+pre_bump_hooks = [
+	"sed -i 's/^version=.*/version={{version}}/' gradle.properties",
+]
+
+# Prefix all SemVer tags with "v" (e.g., v0.1.0, v1.0.0)
+tag_prefix = "v"
+
+# Only allow version bumps from your primary release branch(es)
+branch_whitelist = ["main", "master"]
+
+# Ignore standard merge commits when linting history or building changelogs
+ignore_merge_commits = true
+
+# Commands to run BEFORE creating the release commit and tag
+# Use {{version}} for the bare number (0.1.0) or {{version_tag}} for the full tag (v0.1.0)
+# pre_bump_hooks = ["echo 'Bumping to {{version_tag}}...'"]
+
+# Optional: Automatically push the release commit and tag after bumping
+# post_bump_hooks = [
+#   "git push",
+#   "git push origin {{version_tag}}",
+# ]
+
+[changelog]
+path = "CHANGELOG.md"
+template = "default"
