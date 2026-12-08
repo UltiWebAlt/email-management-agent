@@ -65,7 +65,7 @@
 </td>
 <td>
 <div class="infoBox duration">
-<div class="counter">35.095s</div>
+<div class="counter">35.949s</div>
 <p>duration</p>
 </div>
 </td>
@@ -103,7 +103,7 @@
 <td>1</td>
 <td>0</td>
 <td>0</td>
-<td data-sort-value="563">0.563s</td>
+<td data-sort-value="582">0.582s</td>
 <td class="success" data-sort-value="100">100%</td>
 </tr>
 </tbody>
@@ -116,8 +116,8 @@
 <div class="clipboard-copy-btn-container">
 <button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="root-0-test-stdout-com.ultiweb.jobs.svc.EmailPollingIntegrationTest">Copy</button>
 </div>
-<pre id="root-0-test-stdout-com.ultiweb.jobs.svc.EmailPollingIntegrationTest">02:32:46.191 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.ultiweb.jobs.svc.EmailPollingIntegrationTest]: EmailPollingIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
-02:32:46.911 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.ultiweb.jobs.EmailManagementAgent for test class com.ultiweb.jobs.svc.EmailPollingIntegrationTest
+<pre id="root-0-test-stdout-com.ultiweb.jobs.svc.EmailPollingIntegrationTest">02:42:25.335 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.ultiweb.jobs.svc.EmailPollingIntegrationTest]: EmailPollingIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+02:42:26.215 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.ultiweb.jobs.EmailManagementAgent for test class com.ultiweb.jobs.svc.EmailPollingIntegrationTest
 
   .   ____          _            __ _ _
  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
@@ -128,23 +128,28 @@
 
  :: Spring Boot ::                (v4.2.0)
 
-2026-12-08T02:32:50.971Z  INFO 2724 --- [    Test worker] c.u.j.svc.EmailPollingIntegrationTest    : Starting EmailPollingIntegrationTest using Java 21.0.13.1 with PID 2724 (started by runner in /home/runner/work/email-management-agent/email-management-agent)
-2026-12-08T02:32:50.977Z  INFO 2724 --- [    Test worker] c.u.j.svc.EmailPollingIntegrationTest    : The following 3 profiles are active: &quot;test&quot;, &quot;ollama&quot;, &quot;deepinfra&quot;
-2026-12-08T02:33:06.482Z  INFO 2724 --- [    Test worker] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
-2026-12-08T02:33:06.621Z  INFO 2724 --- [    Test worker] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
-2026-12-08T02:33:06.628Z  INFO 2724 --- [    Test worker] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
-2026-12-08T02:33:06.891Z  INFO 2724 --- [    Test worker] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 15715 ms
-2026-12-08T02:33:10.472Z  INFO 2724 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
-2026-12-08T02:33:12.341Z  INFO 2724 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.sqlite.jdbc4.JDBC4Connection@11c60dee
-2026-12-08T02:33:12.354Z  INFO 2724 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
-2026-12-08T02:33:17.844Z  INFO 2724 --- [    Test worker] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
-2026-12-08T02:33:19.409Z  INFO 2724 --- [    Test worker] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 34495 (http) with context path '/'
-2026-12-08T02:33:19.465Z  INFO 2724 --- [    Test worker] c.u.j.svc.EmailPollingIntegrationTest    : Started EmailPollingIntegrationTest in 31.414 seconds (process running for 39.512)
-2026-12-08T02:33:19.472Z  INFO 2724 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
-2026-12-08T02:33:20.095Z  INFO 2724 --- [    Test worker] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
-2026-12-08T02:33:20.118Z  INFO 2724 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
-2026-12-08T02:33:20.136Z  INFO 2724 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
-2026-12-08T02:33:20.153Z  INFO 2724 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-08T02:42:30.219Z  INFO 2847 --- [    Test worker] c.u.j.svc.EmailPollingIntegrationTest    : Starting EmailPollingIntegrationTest using Java 21.0.13.1 with PID 2847 (started by runner in /home/runner/work/email-management-agent/email-management-agent)
+2026-12-08T02:42:30.229Z  INFO 2847 --- [    Test worker] c.u.j.svc.EmailPollingIntegrationTest    : The following 3 profiles are active: &quot;test&quot;, &quot;ollama&quot;, &quot;deepinfra&quot;
+2026-12-08T02:42:45.590Z  INFO 2847 --- [    Test worker] o.s.boot.tomcat.TomcatWebServer          : Tomcat initialized with port 0 (http)
+2026-12-08T02:42:45.769Z  INFO 2847 --- [    Test worker] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-08T02:42:45.779Z  INFO 2847 --- [    Test worker] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/11.0.27]
+2026-12-08T02:42:46.121Z  INFO 2847 --- [    Test worker] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 15704 ms
+2026-12-08T02:42:50.171Z  INFO 2847 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-08T02:42:51.162Z  INFO 2847 --- [    Test worker] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.sqlite.jdbc4.JDBC4Connection@4f3b4b9e
+2026-12-08T02:42:51.168Z  INFO 2847 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-08T02:42:56.776Z  INFO 2847 --- [    Test worker] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-08T02:42:59.155Z  INFO 2847 --- [    Test worker] o.s.boot.tomcat.TomcatWebServer          : Tomcat started on port 33435 (http) with context path '/'
+2026-12-08T02:42:59.198Z  INFO 2847 --- [    Test worker] c.u.j.svc.EmailPollingIntegrationTest    : Started EmailPollingIntegrationTest in 32.123 seconds (process running for 39.214)
+2026-12-08T02:42:59.202Z  INFO 2847 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
+2026-12-08T02:42:59.838Z  INFO 2847 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
+2026-12-08T02:42:59.839Z  INFO 2847 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
+2026-12-08T02:42:59.839Z  INFO 2847 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 emails pending triage.
+2026-12-08T02:42:59.839Z  INFO 2847 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=0, failed=0, labels applied=0.
+2026-12-08T02:42:59.839Z  INFO 2847 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
+2026-12-08T02:42:59.847Z  INFO 2847 --- [    Test worker] o.s.boot.tomcat.GracefulShutdown         : Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-08T02:42:59.875Z  INFO 2847 --- [tomcat-shutdown] o.s.boot.tomcat.GracefulShutdown         : Graceful shutdown complete
+2026-12-08T02:42:59.883Z  INFO 2847 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-08T02:42:59.899Z  INFO 2847 --- [    Test worker] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
 </pre>
 </span>
 </div>
@@ -172,7 +177,7 @@ WARNING: Dynamic loading of agents will be disallowed by default in a future rel
 <input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
 </label>
 </div>Generated by 
-<a href="https://www.gradle.org">Gradle 9.9.2</a> at Dec 8, 2026, 2:33:35 AM</p>
+<a href="https://www.gradle.org">Gradle 9.9.3</a> at Dec 8, 2026, 2:43:15 AM</p>
 </div>
 </div>
 </body>
