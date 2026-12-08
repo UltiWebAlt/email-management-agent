@@ -1,4 +1,5 @@
 .gradle/
+/.sonar/
 build/
 out/
 /bin/
