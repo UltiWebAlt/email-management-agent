@@ -60492,7 +60492,7 @@
       },
       "invocations": [
         {
-          "startTimeUtc": "2026-12-08T02:44:22.757927343Z",
+          "startTimeUtc": "2026-12-08T12:49:44.092582113Z",
           "exitCode": 0,
           "executionSuccessful": true
         }
@@ -60501,13 +60501,13 @@
       "versionControlProvenance": [
         {
           "repositoryUri": "https://github.com/UltiWebAlt/email-management-agent.git",
-          "revisionId": "494c99c37590e5571bcc4adf3eca72620afdb54b",
+          "revisionId": "12addf11345187ed0e91977ba5980209c521a7c3",
           "branch": "develop",
           "properties": {
             "repoUrl": "https://github.com/UltiWebAlt/email-management-agent.git",
             "lastAuthorName": "Randy Burgess",
             "vcsType": "Git",
-            "lastAuthorEmail": "44614023+ultiwebalt@users.noreply.github.com"
+            "lastAuthorEmail": "rb@ultiweb.com"
           }
         }
       ],
@@ -60642,9 +60642,9 @@
       ],
       "automationDetails": {
         "id": "email-management-agent/qodana/2026-12-08",
-        "guid": "cba0c10f-daf4-4a99-9127-ad9db9eb2946",
+        "guid": "5cfe59ec-0177-427b-928e-c262740d0a85",
         "properties": {
-          "jobUrl": "https://github.com/UltiWebAlt/email-management-agent/actions/runs/47972846860",
+          "jobUrl": "https://github.com/UltiWebAlt/email-management-agent/actions/runs/48063290388",
           "analysisKind": "regular"
         }
       },
