@@ -7,11 +7,11 @@
   "linter": "QDJVM",
   "attributes": {
     "deviceId": "200820300000000-cfa1-6c85-fae0-4c3b3b9f9eb4",
-    "jobUrl": "https://github.com/UltiWebAlt/email-management-agent/actions/runs/46964617343",
+    "jobUrl": "https://github.com/UltiWebAlt/email-management-agent/actions/runs/47967464709",
     "vcs": {
       "sarifIdea": {
         "repositoryUri": "https://github.com/UltiWebAlt/email-management-agent.git",
-        "revisionId": "5e37f72271c72b43d633c485c1316cd97cadfae5",
+        "revisionId": "c9ce49bab6581d5902d2eb3e6d44483241f7465c",
         "branch": "develop"
       }
     },
