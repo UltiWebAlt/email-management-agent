@@ -60,6 +60,17 @@ Use the Gradle wrapper from this directory:
 ./gradlew check
 ```
 
+Run every locally executable CI gate (compilation, unit tests, integration tests,
+SpotBugs, JaCoCo) in one action before pushing:
+
+```bash
+./gradlew localCheck
+```
+
+Network-/OAuth-backed integration tests self-skip unless their `RUN_*` environment
+variables are set, so `localCheck` never contacts Gmail or AI providers by default.
+SonarQube, Qodana, CodeQL, and OpenGrep require external infrastructure and stay CI-only.
+
 Run the focused `SendMessage` tests with:
 
 ```bash

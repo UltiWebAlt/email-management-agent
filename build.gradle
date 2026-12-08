@@ -1,6 +1,3 @@
-import com.github.spotbugs.snom.SpotBugsReport
-import com.github.spotbugs.snom.SpotBugsTask
-
 plugins {
     id 'java'
     id 'jacoco'
@@ -255,6 +252,18 @@ tasks.register('integrationTest', Test) {
 tasks.named('check') {
     dependsOn tasks.named('integrationTest')
     dependsOn tasks.named('jacocoTestReport')
+}
+
+// One-command local verification. `check` already is the complete set of CI-verifiable
+// gates that run without external infrastructure: compileJava/Test/IntegrationTest,
+// :test, :integrationTest (network/OAuth tests self-skip unless their RUN_* env vars
+// are set), all three :spotbugs* tasks, and :jacocoTestReport.
+// Remaining CI jobs cannot run locally as-is: SonarQube (needs Tailscale + server token),
+// Qodana (JetBrains runner), CodeQL (github/codeql-action), OpenGrep (pinned binary + rules).
+tasks.register('localCheck') {
+    group = 'verification'
+    description = 'Runs every locally executable CI gate (unit + integration tests, SpotBugs, JaCoCo).'
+    dependsOn tasks.named('check')
 }
 
 tasks.named('jacocoTestReport', JacocoReport) {

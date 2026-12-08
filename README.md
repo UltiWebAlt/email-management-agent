@@ -170,6 +170,18 @@ Run isolated checks with:
 ./gradlew check
 ```
 
+### ✅ Everything that can run locally
+
+Before pushing, run the single local gate that mirrors the Build workflow:
+
+```bash
+./gradlew localCheck
+```
+
+`localCheck` runs everything CI can verify without external infrastructure: compilation of all source sets, unit tests, integration tests, SpotBugs on all source sets, and the JaCoCo coverage report. Network- and OAuth-backed integration tests self-skip unless you opt in with their `RUN_*` environment variables, so a green run does not call Gmail or any AI provider. Use `./gradlew clean localCheck` after changing dependencies, resources, or anything you suspect is stale.
+
+SonarQube, Qodana, CodeQL, and OpenGrep stay CI-only: they need a Tailscale-reachable SonarQube server, JetBrains Qodana runners, `github/codeql-action`, and the pinned OpenGrep binary with downloaded rules.
+
 ### 📬 Live Gmail and DeepInfra analysis
 
 Real Gmail analysis with DeepInfra summaries and classification remains opt-in and does not apply labels:
