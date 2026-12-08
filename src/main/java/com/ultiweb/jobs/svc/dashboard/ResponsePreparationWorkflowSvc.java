@@ -5,6 +5,7 @@ import com.ultiweb.jobs.svc.email.GmailSentMessage;
 import com.ultiweb.jobs.svc.email.EmailWorkflowLabels;
 import com.ultiweb.jobs.svc.persistence.JobResponseRepository;
 import com.ultiweb.jobs.svc.persistence.ResponseSelectionChange;
+import com.ultiweb.jobs.svc.persistence.ResponseSendCandidate;
 import com.google.api.client.googleapis.json.GoogleJsonResponseException;
 import java.io.IOException;
 import java.time.Clock;
@@ -129,18 +130,7 @@ public class ResponsePreparationWorkflowSvc {
 		boolean attemptStarted = response.reconcileOnly();
 		try {
 			if (response.reconcileOnly()) {
-				final var existing = gmailDraftSvc.findSentReply(response.sourceAccount(),
-						response.sendIdentifier(), recipient);
-				if (existing.isEmpty()) {
-					repository.markResponseSendUnconfirmed(positionId, clock.instant());
-					notifyResponseUpdated(positionId);
-					return false;
-				}
-				final GmailSentMessage sent = existing.orElseThrow();
-				repository.markResponseSent(positionId, response.gmailDraftId(), sent.messageId(), sent.threadId(),
-						"SENT", sent.sentAt() == null ? clock.instant() : sent.sentAt());
-				notifyResponseUpdated(positionId);
-				return true;
+				return reconcileSend(positionId, response, recipient);
 			}
 			String draftId = response.gmailDraftId();
 			if (draftId == null || draftId.isBlank()) {
@@ -170,6 +160,22 @@ public class ResponsePreparationWorkflowSvc {
 			notifyResponseUpdated(positionId);
 			throw exception;
 		}
+	}
+
+	private boolean reconcileSend(final long positionId, final ResponseSendCandidate response, final String recipient)
+			throws IOException {
+		final var existing = gmailDraftSvc.findSentReply(response.sourceAccount(),
+				response.sendIdentifier(), recipient);
+		if (existing.isEmpty()) {
+			repository.markResponseSendUnconfirmed(positionId, clock.instant());
+			notifyResponseUpdated(positionId);
+			return false;
+		}
+		final GmailSentMessage sent = existing.orElseThrow();
+		repository.markResponseSent(positionId, response.gmailDraftId(), sent.messageId(), sent.threadId(),
+				"SENT", sent.sentAt() == null ? clock.instant() : sent.sentAt());
+		notifyResponseUpdated(positionId);
+		return true;
 	}
 
 	private static boolean definitelyRejected(final Exception exception) {
