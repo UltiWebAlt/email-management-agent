@@ -88,49 +88,54 @@
 <div class="clipboard-copy-btn-container">
 <button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="root-0-test-stdout-runningApplicationChecksEmailsQueriesAiAndAppliesLabelsWithoutRepeatingInference()">Copy</button>
 </div>
-<pre id="root-0-test-stdout-runningApplicationChecksEmailsQueriesAiAndAppliesLabelsWithoutRepeatingInference()">2026-12-02T20:37:13.288Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
-2026-12-02T20:37:13.288Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 emails pending triage.
-2026-12-02T20:37:13.289Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=0, failed=0, labels applied=0.
-2026-12-02T20:37:13.289Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
-2026-12-02T20:37:13.346Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
-2026-12-02T20:37:13.362Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
-2026-12-02T20:37:13.363Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 1 emails pending triage.
-2026-12-02T20:37:13.386Z  INFO 2687 --- [     virtual-55] com.ultiweb.jobs.svc.EmailTriageSvc      : Requesting AI summary for account=first@example.com, message=id, bodyCharacters=14
-2026-12-02T20:37:13.400Z  INFO 2687 --- [     virtual-55] com.ultiweb.jobs.svc.EmailTriageSvc      : Requesting AI label recommendation for account=first@example.com, message=id
-2026-12-02T20:37:13.412Z  INFO 2687 --- [     virtual-55] com.ultiweb.jobs.svc.EmailTriageSvc      : Analyzed account=first@example.com, message=id, recommendedLabel=Dev_Jobs
-2026-12-02T20:37:13.416Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Applied label: account=first@example.com, message=id, label=Dev_Jobs
-2026-12-02T20:37:13.417Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=1, already processed=0, failed=0, labels applied=1.
-2026-12-02T20:37:13.420Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 1 labels applied. Waiting for the next polling interval.
-2026-12-02T20:37:13.473Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
-2026-12-02T20:37:13.473Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
-2026-12-02T20:37:13.474Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 1 emails pending triage.
-2026-12-02T20:37:13.474Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=1, failed=0, labels applied=0.
-2026-12-02T20:37:13.474Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
-2026-12-02T20:37:13.525Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
-2026-12-02T20:37:13.525Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
-2026-12-02T20:37:13.526Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 1 emails pending triage.
-2026-12-02T20:37:13.526Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=1, failed=0, labels applied=0.
-2026-12-02T20:37:13.526Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
-2026-12-02T20:37:13.584Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
-2026-12-02T20:37:13.584Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
-2026-12-02T20:37:13.585Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 1 emails pending triage.
-2026-12-02T20:37:13.585Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=1, failed=0, labels applied=0.
-2026-12-02T20:37:13.585Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
-2026-12-02T20:37:13.638Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
-2026-12-02T20:37:13.639Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
-2026-12-02T20:37:13.639Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 1 emails pending triage.
-2026-12-02T20:37:13.639Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=1, failed=0, labels applied=0.
-2026-12-02T20:37:13.639Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
-2026-12-02T20:37:13.693Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
-2026-12-02T20:37:13.693Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
-2026-12-02T20:37:13.695Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 1 emails pending triage.
-2026-12-02T20:37:13.700Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=1, failed=0, labels applied=0.
-2026-12-02T20:37:13.700Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
-2026-12-02T20:37:13.752Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
-2026-12-02T20:37:13.753Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
-2026-12-02T20:37:13.753Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 1 emails pending triage.
-2026-12-02T20:37:13.753Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=1, failed=0, labels applied=0.
-2026-12-02T20:37:13.753Z  INFO 2687 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
+<pre id="root-0-test-stdout-runningApplicationChecksEmailsQueriesAiAndAppliesLabelsWithoutRepeatingInference()">2026-12-08T02:03:04.899Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
+2026-12-08T02:03:04.904Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 emails pending triage.
+2026-12-08T02:03:04.904Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=0, failed=0, labels applied=0.
+2026-12-08T02:03:04.908Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
+2026-12-08T02:03:04.960Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
+2026-12-08T02:03:04.961Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
+2026-12-08T02:03:04.962Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 emails pending triage.
+2026-12-08T02:03:04.962Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=0, failed=0, labels applied=0.
+2026-12-08T02:03:04.962Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
+2026-12-08T02:03:05.012Z  INFO 2741 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
+2026-12-08T02:03:05.026Z  INFO 2741 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
+2026-12-08T02:03:05.031Z  INFO 2741 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 1 emails pending triage.
+2026-12-08T02:03:05.044Z  INFO 2741 --- [     virtual-55] com.ultiweb.jobs.svc.EmailTriageSvc      : Requesting AI summary for account=first@example.com, message=id, bodyCharacters=14
+2026-12-08T02:03:05.061Z  INFO 2741 --- [     virtual-55] com.ultiweb.jobs.svc.EmailTriageSvc      : Requesting AI label recommendation for account=first@example.com, message=id
+2026-12-08T02:03:05.069Z  INFO 2741 --- [     virtual-55] com.ultiweb.jobs.svc.EmailTriageSvc      : Analyzed account=first@example.com, message=id, recommendedLabel=Dev_Jobs
+2026-12-08T02:03:05.076Z  INFO 2741 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailTriageSvc      : Applied label: account=first@example.com, message=id, label=Dev_Jobs
+2026-12-08T02:03:05.076Z  INFO 2741 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=1, already processed=0, failed=0, labels applied=1.
+2026-12-08T02:03:05.077Z  INFO 2741 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 1 labels applied. Waiting for the next polling interval.
+2026-12-08T02:03:05.128Z  INFO 2741 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
+2026-12-08T02:03:05.129Z  INFO 2741 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
+2026-12-08T02:03:05.129Z  INFO 2741 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 1 emails pending triage.
+2026-12-08T02:03:05.130Z  INFO 2741 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=1, failed=0, labels applied=0.
+2026-12-08T02:03:05.130Z  INFO 2741 --- [   scheduling-2] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
+2026-12-08T02:03:05.181Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
+2026-12-08T02:03:05.182Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
+2026-12-08T02:03:05.182Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 1 emails pending triage.
+2026-12-08T02:03:05.183Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=1, failed=0, labels applied=0.
+2026-12-08T02:03:05.183Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
+2026-12-08T02:03:05.236Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
+2026-12-08T02:03:05.236Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
+2026-12-08T02:03:05.237Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 1 emails pending triage.
+2026-12-08T02:03:05.237Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=1, failed=0, labels applied=0.
+2026-12-08T02:03:05.237Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
+2026-12-08T02:03:05.291Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
+2026-12-08T02:03:05.291Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
+2026-12-08T02:03:05.292Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 1 emails pending triage.
+2026-12-08T02:03:05.292Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=1, failed=0, labels applied=0.
+2026-12-08T02:03:05.292Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
+2026-12-08T02:03:05.344Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
+2026-12-08T02:03:05.345Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
+2026-12-08T02:03:05.345Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 1 emails pending triage.
+2026-12-08T02:03:05.345Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=1, failed=0, labels applied=0.
+2026-12-08T02:03:05.345Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
+2026-12-08T02:03:05.398Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Starting unread-email poll for the configured Gmail accounts.
+2026-12-08T02:03:05.399Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 manually tagged architect emails pending persistence.
+2026-12-08T02:03:05.400Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Retrieved 0 emails pending triage.
+2026-12-08T02:03:05.400Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailTriageSvc      : Triage complete: analyzed=0, already processed=0, failed=0, labels applied=0.
+2026-12-08T02:03:05.400Z  INFO 2741 --- [   scheduling-1] com.ultiweb.jobs.svc.EmailPollingJob     : Unread-email poll finished: 0 labels applied. Waiting for the next polling interval.
 </pre>
 </span>
 </div>
@@ -144,7 +149,7 @@
 <input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
 </label>
 </div>Generated by 
-<a href="https://www.gradle.org">Gradle 9.9.2</a> at Dec 2, 2026, 8:37:23 PM</p>
+<a href="https://www.gradle.org">Gradle 9.9.2</a> at Dec 8, 2026, 2:03:23 AM</p>
 </div>
 </div>
 </body>

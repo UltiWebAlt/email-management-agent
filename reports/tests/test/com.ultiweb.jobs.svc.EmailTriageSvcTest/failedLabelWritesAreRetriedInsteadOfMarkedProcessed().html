@@ -63,7 +63,7 @@
 </td>
 <td>
 <div class="infoBox duration">
-<div class="counter">0.033s</div>
+<div class="counter">0.053s</div>
 <p>duration</p>
 </div>
 </td>
@@ -88,12 +88,12 @@
 <div class="clipboard-copy-btn-container">
 <button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="root-0-test-stdout-failedLabelWritesAreRetriedInsteadOfMarkedProcessed()">Copy</button>
 </div>
-<pre id="root-0-test-stdout-failedLabelWritesAreRetriedInsteadOfMarkedProcessed()">20:37:14.887 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 0 manually tagged architect emails pending persistence.
-20:37:14.888 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 1 emails pending triage.
-20:37:14.890 [virtual-79] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI summary for account=first@example.com, message=1, bodyCharacters=11
-20:37:14.891 [virtual-79] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI label recommendation for account=first@example.com, message=1
-20:37:14.892 [virtual-79] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Analyzed account=first@example.com, message=1, recommendedLabel=Dev_Jobs
-20:37:14.893 [Test worker] ERROR com.ultiweb.jobs.svc.EmailTriageSvc -- Triage failed for account=first@example.com, message=1; retrying on the next poll.
+<pre id="root-0-test-stdout-failedLabelWritesAreRetriedInsteadOfMarkedProcessed()">02:03:06.148 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 0 manually tagged architect emails pending persistence.
+02:03:06.151 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 1 emails pending triage.
+02:03:06.151 [virtual-79] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI summary for account=first@example.com, message=1, bodyCharacters=11
+02:03:06.152 [virtual-79] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI label recommendation for account=first@example.com, message=1
+02:03:06.152 [virtual-79] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Analyzed account=first@example.com, message=1, recommendedLabel=Dev_Jobs
+02:03:06.155 [Test worker] ERROR com.ultiweb.jobs.svc.EmailTriageSvc -- Triage failed for account=first@example.com, message=1; retrying on the next poll.
 java.io.IOException: Gmail unavailable
 	at com.ultiweb.jobs.svc.EmailTriageSvc.applyWorkflowLabels(EmailTriageSvc.java:160)
 	at com.ultiweb.jobs.svc.EmailTriageSvc.processEmails(EmailTriageSvc.java:77)
@@ -189,14 +189,14 @@ java.io.IOException: Gmail unavailable
 	at org.gradle.process.internal.worker.child.SystemApplicationClassLoaderWorker.call(SystemApplicationClassLoaderWorker.java:72)
 	at worker.org.gradle.process.internal.worker.GradleWorkerMain.run(GradleWorkerMain.java:69)
 	at worker.org.gradle.process.internal.worker.GradleWorkerMain.main(GradleWorkerMain.java:74)
-20:37:14.898 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Triage complete: analyzed=0, already processed=0, failed=1, labels applied=0.
-20:37:14.898 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 0 manually tagged architect emails pending persistence.
-20:37:14.898 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 1 emails pending triage.
-20:37:14.900 [virtual-80] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI summary for account=first@example.com, message=1, bodyCharacters=11
-20:37:14.901 [virtual-80] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI label recommendation for account=first@example.com, message=1
-20:37:14.901 [virtual-80] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Analyzed account=first@example.com, message=1, recommendedLabel=Dev_Jobs
-20:37:14.906 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Applied label: account=first@example.com, message=1, label=Dev_Jobs
-20:37:14.907 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Triage complete: analyzed=1, already processed=0, failed=0, labels applied=1.
+02:03:06.164 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Triage complete: analyzed=0, already processed=0, failed=1, labels applied=0.
+02:03:06.165 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 0 manually tagged architect emails pending persistence.
+02:03:06.165 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 1 emails pending triage.
+02:03:06.165 [virtual-80] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI summary for account=first@example.com, message=1, bodyCharacters=11
+02:03:06.173 [virtual-80] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI label recommendation for account=first@example.com, message=1
+02:03:06.173 [virtual-80] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Analyzed account=first@example.com, message=1, recommendedLabel=Dev_Jobs
+02:03:06.179 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Applied label: account=first@example.com, message=1, label=Dev_Jobs
+02:03:06.179 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Triage complete: analyzed=1, already processed=0, failed=0, labels applied=1.
 </pre>
 </span>
 </div>
@@ -210,7 +210,7 @@ java.io.IOException: Gmail unavailable
 <input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
 </label>
 </div>Generated by 
-<a href="https://www.gradle.org">Gradle 9.9.2</a> at Dec 2, 2026, 8:37:20 PM</p>
+<a href="https://www.gradle.org">Gradle 9.9.2</a> at Dec 8, 2026, 2:03:20 AM</p>
 </div>
 </div>
 </body>

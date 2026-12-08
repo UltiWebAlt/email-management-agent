@@ -63,7 +63,7 @@
 </td>
 <td>
 <div class="infoBox duration">
-<div class="counter">1.197s</div>
+<div class="counter">1.304s</div>
 <p>duration</p>
 </div>
 </td>
@@ -88,13 +88,13 @@
 <div class="clipboard-copy-btn-container">
 <button class="clipboard-copy-btn" aria-label="Copy to clipboard" data-copy-element-id="root-0-test-stdout-failedInferenceDoesNotBlockOtherMessagesAndIsRetriedNextPoll()">Copy</button>
 </div>
-<pre id="root-0-test-stdout-failedInferenceDoesNotBlockOtherMessagesAndIsRetriedNextPoll()">20:37:14.599 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 0 manually tagged architect emails pending persistence.
-20:37:14.605 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 2 emails pending triage.
-20:37:14.626 [virtual-65] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI summary for account=first@example.com, message=1, bodyCharacters=11
-20:37:14.627 [virtual-67] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI summary for account=second@example.com, message=1, bodyCharacters=10
-20:37:14.634 [virtual-67] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI label recommendation for account=second@example.com, message=1
-20:37:14.635 [virtual-67] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Analyzed account=second@example.com, message=1, recommendedLabel=General_News_Publications
-20:37:14.638 [Test worker] ERROR com.ultiweb.jobs.svc.EmailTriageSvc -- Triage failed for account=first@example.com, message=1; retrying on the next poll.
+<pre id="root-0-test-stdout-failedInferenceDoesNotBlockOtherMessagesAndIsRetriedNextPoll()">02:03:05.817 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 0 manually tagged architect emails pending persistence.
+02:03:05.825 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 2 emails pending triage.
+02:03:05.846 [virtual-65] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI summary for account=first@example.com, message=1, bodyCharacters=11
+02:03:05.847 [virtual-67] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI summary for account=second@example.com, message=1, bodyCharacters=10
+02:03:05.853 [virtual-67] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI label recommendation for account=second@example.com, message=1
+02:03:05.854 [virtual-67] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Analyzed account=second@example.com, message=1, recommendedLabel=General_News_Publications
+02:03:05.858 [Test worker] ERROR com.ultiweb.jobs.svc.EmailTriageSvc -- Triage failed for account=first@example.com, message=1; retrying on the next poll.
 java.util.concurrent.CompletionException: java.lang.IllegalStateException: Inference unavailable
 	at java.base/java.util.concurrent.CompletableFuture.encodeThrowable(CompletableFuture.java:315)
 	at java.base/java.util.concurrent.CompletableFuture.completeThrowable(CompletableFuture.java:320)
@@ -106,15 +106,15 @@ Caused by: java.lang.IllegalStateException: Inference unavailable
 	at com.ultiweb.jobs.svc.EmailTriageSvc.lambda$processEmails$0(EmailTriageSvc.java:70)
 	at java.base/java.util.concurrent.CompletableFuture$AsyncSupply.run(CompletableFuture.java:1768)
 	... 2 common frames omitted
-20:37:14.638 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Applied label: account=second@example.com, message=1, label=General_News_Publications
-20:37:14.639 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Triage complete: analyzed=1, already processed=0, failed=1, labels applied=1.
-20:37:14.639 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 0 manually tagged architect emails pending persistence.
-20:37:14.639 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 2 emails pending triage.
-20:37:14.641 [virtual-71] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI summary for account=first@example.com, message=1, bodyCharacters=11
-20:37:14.641 [virtual-71] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI label recommendation for account=first@example.com, message=1
-20:37:14.642 [virtual-71] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Analyzed account=first@example.com, message=1, recommendedLabel=Dev_Jobs
-20:37:14.648 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Applied label: account=first@example.com, message=1, label=Dev_Jobs
-20:37:14.648 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Triage complete: analyzed=1, already processed=1, failed=0, labels applied=1.
+02:03:05.860 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Applied label: account=second@example.com, message=1, label=General_News_Publications
+02:03:05.861 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Triage complete: analyzed=1, already processed=0, failed=1, labels applied=1.
+02:03:05.861 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 0 manually tagged architect emails pending persistence.
+02:03:05.861 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Retrieved 2 emails pending triage.
+02:03:05.867 [virtual-71] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI summary for account=first@example.com, message=1, bodyCharacters=11
+02:03:05.868 [virtual-71] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Requesting AI label recommendation for account=first@example.com, message=1
+02:03:05.869 [virtual-71] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Analyzed account=first@example.com, message=1, recommendedLabel=Dev_Jobs
+02:03:05.871 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Applied label: account=first@example.com, message=1, label=Dev_Jobs
+02:03:05.871 [Test worker] INFO com.ultiweb.jobs.svc.EmailTriageSvc -- Triage complete: analyzed=1, already processed=1, failed=0, labels applied=1.
 </pre>
 </span>
 </div>
@@ -128,7 +128,7 @@ Caused by: java.lang.IllegalStateException: Inference unavailable
 <input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
 </label>
 </div>Generated by 
-<a href="https://www.gradle.org">Gradle 9.9.2</a> at Dec 2, 2026, 8:37:20 PM</p>
+<a href="https://www.gradle.org">Gradle 9.9.2</a> at Dec 8, 2026, 2:03:20 AM</p>
 </div>
 </div>
 </body>
