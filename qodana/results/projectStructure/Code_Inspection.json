@@ -87,7 +87,7 @@
           "type": "Library"
         },
         {
-          "name": "Gradle: com.google.api-client:google-api-client:2.9.2",
+          "name": "Gradle: com.google.api-client:google-api-client:2.9.3",
           "type": "Library"
         },
         {
@@ -947,7 +947,7 @@
           "type": "Library"
         },
         {
-          "name": "Gradle: com.google.api-client:google-api-client:2.9.2",
+          "name": "Gradle: com.google.api-client:google-api-client:2.9.3",
           "type": "Library"
         },
         {
@@ -1675,7 +1675,7 @@
           "type": "Library"
         },
         {
-          "name": "Gradle: com.google.api-client:google-api-client:2.9.2",
+          "name": "Gradle: com.google.api-client:google-api-client:2.9.3",
           "type": "Library"
         },
         {

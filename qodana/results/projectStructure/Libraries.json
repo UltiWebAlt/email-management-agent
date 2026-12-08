@@ -43,9 +43,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: com.google.api-client:google-api-client:2.9.2",
+      "name": "Gradle: com.google.api-client:google-api-client:2.9.3",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.api-client/google-api-client/2.9.2/5725d44dda21852e9617e62351fa620e9a75fa07/google-api-client-2.9.2.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.api-client/google-api-client/2.9.3/3304361c3306bc749d439588107147ae62972a2/google-api-client-2.9.3.jar!/"
       ],
       "properties": {}
     },

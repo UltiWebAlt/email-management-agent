@@ -50,12 +50,12 @@
       "version": "1.24.1"
     },
     {
-      "ideaName": "Gradle: com.google.api-client:google-api-client:2.9.2",
-      "gradleName": "com.google.api-client:google-api-client:2.9.2",
+      "ideaName": "Gradle: com.google.api-client:google-api-client:2.9.3",
+      "gradleName": "com.google.api-client:google-api-client:2.9.3",
       "unresolved": false,
       "groupId": "com.google.api-client",
       "artifactId": "google-api-client",
-      "version": "2.9.2"
+      "version": "2.9.3"
     },
     {
       "ideaName": "Gradle: com.google.oauth-client:google-oauth-client-jetty:1.39.0",
