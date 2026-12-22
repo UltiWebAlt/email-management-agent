@@ -60492,7 +60492,7 @@
       },
       "invocations": [
         {
-          "startTimeUtc": "2026-12-22T02:28:02.440860742Z",
+          "startTimeUtc": "2026-12-22T02:35:06.847874175Z",
           "exitCode": 0,
           "executionSuccessful": true
         }
@@ -60501,7 +60501,7 @@
       "versionControlProvenance": [
         {
           "repositoryUri": "https://github.com/UltiWebAlt/email-management-agent.git",
-          "revisionId": "f2c6a717e25a25c5102123c8fe93935eb90185ed",
+          "revisionId": "463b8c472fbb2a7aa32cef25396ec89935b9a82c",
           "branch": "develop",
           "properties": {
             "repoUrl": "https://github.com/UltiWebAlt/email-management-agent.git",
@@ -60642,9 +60642,9 @@
       ],
       "automationDetails": {
         "id": "email-management-agent/qodana/2026-12-22",
-        "guid": "4e2dab83-82f2-4224-aaa9-53387edc7f95",
+        "guid": "658f0143-782c-485e-a947-ca9e1e82c7cc",
         "properties": {
-          "jobUrl": "https://github.com/UltiWebAlt/email-management-agent/actions/runs/50954076071",
+          "jobUrl": "https://github.com/UltiWebAlt/email-management-agent/actions/runs/50955191005",
           "analysisKind": "regular"
         }
       },
@@ -60653,122 +60653,6 @@
         "\n"
       ],
       "properties": {
-        "qodana.promo.results": [
-          {
-            "ruleId": "DuplicateExpressions",
-            "kind": "fail",
-            "level": "note",
-            "message": {
-              "text": "Multiple occurrences of 'candidate.followUpContent() == null || candidate.followUpContent().isBlank()'",
-              "markdown": "Multiple occurrences of `candidate.followUpContent() == null || candidate.followUpContent().isBlank()`"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "src/main/java/com/ultiweb/jobs/svc/dashboard/ResponseFollowUpSvc.java",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 98,
-                    "startColumn": 23,
-                    "charOffset": 4485,
-                    "charLength": 76,
-                    "snippet": {
-                      "text": "candidate.followUpContent() == null || candidate.followUpContent().isBlank()"
-                    },
-                    "sourceLanguage": "JAVA"
-                  },
-                  "contextRegion": {
-                    "startLine": 96,
-                    "startColumn": 1,
-                    "charOffset": 4351,
-                    "charLength": 376,
-                    "snippet": {
-                      "text": "\n\tprivate void sendFollowUp(final ResponseFollowUpCandidate candidate) throws IOException, MessagingException {\n\t\tfinal String body = candidate.followUpContent() == null || candidate.followUpContent().isBlank()\n\t\t\t\t? replyGenerator.generateFollowUp(candidate) : candidate.followUpContent();\n\t\tif (candidate.followUpContent() == null || candidate.followUpContent().isBlank()) {"
-                    },
-                    "sourceLanguage": "JAVA"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "email-management-agent.main",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "eaf401677eb6212f",
-              "equalIndicator/v1": "2d30ba3584f83ed5c66f921c6faec506a4af4c9c9089c917b0d6cc4b5731f750"
-            },
-            "properties": {
-              "ideaSeverity": "WEAK WARNING",
-              "qodanaSeverity": "Moderate",
-              "problemType": "REGULAR",
-              "tags": [
-                "JAVA"
-              ]
-            }
-          },
-          {
-            "ruleId": "DuplicateExpressions",
-            "kind": "fail",
-            "level": "note",
-            "message": {
-              "text": "Multiple occurrences of 'candidate.followUpContent() == null || candidate.followUpContent().isBlank()'",
-              "markdown": "Multiple occurrences of `candidate.followUpContent() == null || candidate.followUpContent().isBlank()`"
-            },
-            "locations": [
-              {
-                "physicalLocation": {
-                  "artifactLocation": {
-                    "uri": "src/main/java/com/ultiweb/jobs/svc/dashboard/ResponseFollowUpSvc.java",
-                    "uriBaseId": "SRCROOT"
-                  },
-                  "region": {
-                    "startLine": 100,
-                    "startColumn": 7,
-                    "charOffset": 4648,
-                    "charLength": 76,
-                    "snippet": {
-                      "text": "candidate.followUpContent() == null || candidate.followUpContent().isBlank()"
-                    },
-                    "sourceLanguage": "JAVA"
-                  },
-                  "contextRegion": {
-                    "startLine": 98,
-                    "startColumn": 1,
-                    "charOffset": 4463,
-                    "charLength": 351,
-                    "snippet": {
-                      "text": "\t\tfinal String body = candidate.followUpContent() == null || candidate.followUpContent().isBlank()\n\t\t\t\t? replyGenerator.generateFollowUp(candidate) : candidate.followUpContent();\n\t\tif (candidate.followUpContent() == null || candidate.followUpContent().isBlank()) {\n\t\t\trepository.storeFollowUpContent(candidate.positionId(), body, clock.instant());\n\t\t}"
-                    },
-                    "sourceLanguage": "JAVA"
-                  }
-                },
-                "logicalLocations": [
-                  {
-                    "fullyQualifiedName": "email-management-agent.main",
-                    "kind": "module"
-                  }
-                ]
-              }
-            ],
-            "partialFingerprints": {
-              "equalIndicator/v2": "18deba7642b9608d",
-              "equalIndicator/v1": "dacfdc3b138d56defc7e2d0dcc820ebe3689d429e8b8625c638ab8e3bfae6c9f"
-            },
-            "properties": {
-              "ideaSeverity": "WEAK WARNING",
-              "qodanaSeverity": "Moderate",
-              "problemType": "REGULAR",
-              "tags": [
-                "JAVA"
-              ]
-            }
-          }
-        ],
         "qodana.coverage.files.provided": false,
         "configProfile": "starter",
         "deviceId": "200820300000000-cfa1-6c85-fae0-4c3b3b9f9eb4",
