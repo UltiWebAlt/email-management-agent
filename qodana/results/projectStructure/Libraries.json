@@ -1,30 +1,30 @@
 {
   "libraries": [
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-starter-webmvc:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-starter-webmvc:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-webmvc/4.2.0/8a978c9362fe4e1fc49b53dff9eefb6782ca3320/spring-boot-starter-webmvc-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-webmvc/4.2.1/ac869486ea7d4b09a4c0b1ecfb9a3d4eb62cd2f9/spring-boot-starter-webmvc-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-starter-jdbc:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-starter-jdbc:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-jdbc/4.2.0/e3b70efd93aa472747793628615fa22ba68a887d/spring-boot-starter-jdbc-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-jdbc/4.2.1/add65b4a3f2ffccda3841cbcfd0e10b842744e0b/spring-boot-starter-jdbc-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-starter-model-ollama:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-starter-model-ollama:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-starter-model-ollama/2.1.0/ab6b6e284e8870f21051d76d7888386606bfb214/spring-ai-starter-model-ollama-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-starter-model-ollama/2.1.1/fa92c1dc5496c9dc60d5296513f391483d2aa3ea/spring-ai-starter-model-ollama-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-starter-model-openai:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-starter-model-openai:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-starter-model-openai/2.1.0/78c1e8ec2339eb6759c5b6970fbe00e7ecae87e2/spring-ai-starter-model-openai-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-starter-model-openai/2.1.1/10bdc2e366f253a5ace14a9c75ed20d710ae8de7/spring-ai-starter-model-openai-2.1.1.jar!/"
       ],
       "properties": {}
     },
@@ -43,16 +43,16 @@
       "properties": {}
     },
     {
-      "name": "Gradle: com.google.api-client:google-api-client:2.9.3",
+      "name": "Gradle: com.google.api-client:google-api-client:2.9.4",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.api-client/google-api-client/2.9.3/3304361c3306bc749d439588107147ae62972a2/google-api-client-2.9.3.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.api-client/google-api-client/2.9.4/90189a8275e26673cf831f1e094b79d18edcbba3/google-api-client-2.9.4.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: com.google.oauth-client:google-oauth-client-jetty:1.39.0",
+      "name": "Gradle: com.google.oauth-client:google-oauth-client-jetty:1.40.0",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.oauth-client/google-oauth-client-jetty/1.39.0/67b7851cff17b6459ae11525e94cfe32b560be59/google-oauth-client-jetty-1.39.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.oauth-client/google-oauth-client-jetty/1.40.0/353a461f7b8d8d6b2c44305535b3a90ba3f8bc8d/google-oauth-client-jetty-1.40.0.jar!/"
       ],
       "properties": {}
     },
@@ -78,44 +78,44 @@
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-starter:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-starter:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter/4.2.0/c6374dd5b0dacf0ee8d96a1b87eac261e75c04f6/spring-boot-starter-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter/4.2.1/a4caa3a71f04e05c481cee6132e7dfce4e2e9e39/spring-boot-starter-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-starter-jackson:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-starter-jackson:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-jackson/4.2.0/926e1361171edcc8a1a599ebbe2e467964ce38ff/spring-boot-starter-jackson-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-jackson/4.2.1/b94276a0eb2b3c2c3f97a84b2be27f4997337243/spring-boot-starter-jackson-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-starter-tomcat:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-starter-tomcat:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-tomcat/4.2.0/ed3c0c5879952648f9fc4a788494e9df45f628ae/spring-boot-starter-tomcat-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-tomcat/4.2.1/75a8be594d23ad04fc8401d4c424fd12420afd0f/spring-boot-starter-tomcat-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-http-converter:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-http-converter:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-http-converter/4.2.0/4cb2c55788831ed566322500dda58546dc3cd5c/spring-boot-http-converter-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-http-converter/4.2.1/8175e6c8184a1a1c5db502d64974dc48495988e6/spring-boot-http-converter-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-webmvc:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-webmvc:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-webmvc/4.2.0/301aa50c82653ed8b25293fb712e0debdc4dfd27/spring-boot-webmvc-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-webmvc/4.2.1/11d9959d9aee7481b345b4a075d5201a061a9946/spring-boot-webmvc-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-jdbc:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-jdbc:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-jdbc/4.2.0/1d5759ba5aca75587b5b2148bad2ae8e0dd7a12/spring-boot-jdbc-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-jdbc/4.2.1/3b00aa6970349d661202b0181cbcf36bd2d52e9b/spring-boot-jdbc-4.2.1.jar!/"
       ],
       "properties": {}
     },
@@ -127,65 +127,65 @@
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-starter-webclient:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-starter-webclient:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-webclient/4.2.0/d57c6a1bf6faf48defcfc27e95c448a8318e6ac1/spring-boot-starter-webclient-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-webclient/4.2.1/e0c49c2acfb82c46504ef063b25e4f6f324030fd/spring-boot-starter-webclient-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-starter-restclient:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-starter-restclient:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-restclient/4.2.0/718dc191d8f69291dbea4528545eb2d47cadcf94/spring-boot-starter-restclient-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-restclient/4.2.1/e7e9ae86d8b47d4e8405d55e370b7fd0fee228d4/spring-boot-starter-restclient-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-ollama:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-ollama:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-ollama/2.1.0/608b3d209a19ea2550eed878f245734baabac613/spring-ai-autoconfigure-model-ollama-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-ollama/2.1.1/67fb07e844dacd59f5935347ed65802ffdb80311/spring-ai-autoconfigure-model-ollama-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-ollama:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-ollama:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-ollama/2.1.0/1efa285014e5aae3360d0df27427772203984ab7/spring-ai-ollama-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-ollama/2.1.1/fc23342682154018a2d985156022d4b1ddb14dd2/spring-ai-ollama-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-client-chat:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-client-chat:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-client-chat/2.1.0/96c86267570ec55808eddf3a3e28be86d2c7c638/spring-ai-client-chat-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-client-chat/2.1.1/8077a9e05f272012943b75111a85586a0c6ece0a/spring-ai-client-chat-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-chat-client:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-chat-client:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-chat-client/2.1.0/a8704e33bb02f2286c09825443c9c431ab6f1dc5/spring-ai-autoconfigure-model-chat-client-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-chat-client/2.1.1/c2e43229a953eb6e60183f397601800cdbe7c9ac/spring-ai-autoconfigure-model-chat-client-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-chat-memory:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-chat-memory:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-chat-memory/2.1.0/c6b19be245dbc0d8e36d57d37c6c9912bd062f18/spring-ai-autoconfigure-model-chat-memory-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-chat-memory/2.1.1/a8dd63c492a777f469e46954ce83336a609c8eff/spring-ai-autoconfigure-model-chat-memory-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-openai:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-openai:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-openai/2.1.0/5bc3d750e7fa55cc99112a2b0eb32af13fe43b66/spring-ai-autoconfigure-model-openai-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-openai/2.1.1/674eed026d9e7bcd0ac9acee7a7cc520fb3a7af0/spring-ai-autoconfigure-model-openai-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-openai:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-openai:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-openai/2.1.0/1b1cbdf0fe3aad25a236e5bd6c2e3e5e3ad1e3e8/spring-ai-openai-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-openai/2.1.1/b39deae0b9565162f4771afe177dd30d31f0e91d/spring-ai-openai-2.1.1.jar!/"
       ],
       "properties": {}
     },
@@ -204,9 +204,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: com.google.oauth-client:google-oauth-client:1.39.0",
+      "name": "Gradle: com.google.oauth-client:google-oauth-client:1.40.0",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.oauth-client/google-oauth-client/1.39.0/99f02f3c46c68c01dfc95878456b009a13229c88/google-oauth-client-1.39.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.oauth-client/google-oauth-client/1.40.0/919a6ae9d039684f26561bd37838dc221b668108/google-oauth-client-1.40.0.jar!/"
       ],
       "properties": {}
     },
@@ -225,9 +225,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: com.google.http-client:google-http-client-gson:2.0.0",
+      "name": "Gradle: com.google.http-client:google-http-client-gson:2.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.http-client/google-http-client-gson/2.0.0/59b964f378897f070d1eb3052a7207583d190536/google-http-client-gson-2.0.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.http-client/google-http-client-gson/2.2.1/45a26f9dbf5d96b7fca79c30e841d51c4e5d3afb/google-http-client-gson-2.2.1.jar!/"
       ],
       "properties": {}
     },
@@ -239,9 +239,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: com.google.http-client:google-http-client-apache-v2:2.0.0",
+      "name": "Gradle: com.google.http-client:google-http-client-apache-v2:2.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.http-client/google-http-client-apache-v2/2.0.0/9d7ec2f47541ac747bce141c0d04b07c01a9f820/google-http-client-apache-v2-2.0.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.http-client/google-http-client-apache-v2/2.2.1/f9769fd8fe3821c3144c8d7ba7a69a68b7e1206a/google-http-client-apache-v2-2.2.1.jar!/"
       ],
       "properties": {}
     },
@@ -260,16 +260,16 @@
       "properties": {}
     },
     {
-      "name": "Gradle: com.google.http-client:google-http-client:2.0.0",
+      "name": "Gradle: com.google.http-client:google-http-client:2.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.http-client/google-http-client/2.0.0/bcb2279b29d541ab39439b244feeef2bb9feacd8/google-http-client-2.0.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.http-client/google-http-client/2.2.1/a6d4fa5ccafb377d8533a9c05e1771c87a1d16dd/google-http-client-2.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: com.google.oauth-client:google-oauth-client-java6:1.39.0",
+      "name": "Gradle: com.google.oauth-client:google-oauth-client-java6:1.40.0",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.oauth-client/google-oauth-client-java6/1.39.0/e7feda6c351328fa1dae884e30d2c7bef69fcba7/google-oauth-client-java6-1.39.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.oauth-client/google-oauth-client-java6/1.40.0/df9f792d12e5d118673c6eb21d7dd8777964366/google-oauth-client-java6-1.40.0.jar!/"
       ],
       "properties": {}
     },
@@ -288,16 +288,16 @@
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-starter-logging:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-starter-logging:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-logging/4.2.0/f118efbf2913a1c398e9ca384a1a0c3e5b7666d6/spring-boot-starter-logging-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-logging/4.2.1/dd68e9020d5bed427e693679404ab9285e51133c/spring-boot-starter-logging-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-autoconfigure:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-autoconfigure:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-autoconfigure/4.2.0/1d7325263a9b347c0aeda645bf4f99a33beeff6e/spring-boot-autoconfigure-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-autoconfigure/4.2.1/c69dae99f453c0d299811fc1646d93d815e2359b/spring-boot-autoconfigure-4.2.1.jar!/"
       ],
       "properties": {}
     },
@@ -316,170 +316,170 @@
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-jackson:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-jackson:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-jackson/4.2.0/58e1e4498310c34c1f950e1114e20aab33e00b0a/spring-boot-jackson-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-jackson/4.2.1/63f3d1bf671b6beb63ee90e620d290fae27182bb/spring-boot-jackson-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-starter-tomcat-runtime:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-starter-tomcat-runtime:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-tomcat-runtime/4.2.0/aa82ef84695f41f022b22349d372048da7f580e0/spring-boot-starter-tomcat-runtime-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-tomcat-runtime/4.2.1/d2c613795619f425455c913e44117a62cc1b8f83/spring-boot-starter-tomcat-runtime-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-tomcat:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-tomcat:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-tomcat/4.2.0/2e58121379b89f5da72be99ea2b4e3614472eaf1/spring-boot-tomcat-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-tomcat/4.2.1/1313a2625222fae911925441d9d76808e3e98c51/spring-boot-tomcat-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot/4.2.0/9bc4b841308565a687751e36b5fa438bf308e5a5/spring-boot-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot/4.2.1/2a0bb38ccb7f10f16a81971df324bc4afc885787/spring-boot-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework:spring-web:7.1.0",
+      "name": "Gradle: org.springframework:spring-web:7.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-web/7.1.0/716a572fdd31ec77ca8cf273cd4d72606f88fe16/spring-web-7.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-web/7.1.1/4dafbcef57576f184340bb221c5780f62e577d8d/spring-web-7.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-servlet:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-servlet:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-servlet/4.2.0/f826d01a01e44aca831a1f685028eff3459b8334/spring-boot-servlet-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-servlet/4.2.1/7fbc333d55f7ed33c4e0f7af694dc2ac74da1f86/spring-boot-servlet-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework:spring-webmvc:7.1.0",
+      "name": "Gradle: org.springframework:spring-webmvc:7.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-webmvc/7.1.0/6f584dd555224de27cfbdd9f00b9a13c428081d9/spring-webmvc-7.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-webmvc/7.1.1/e243467ced6581e57fb9052887b6e9514ac29378/spring-webmvc-7.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-sql:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-sql:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-sql/4.2.0/5682c7055b96aea16cfc0c3ceb83d9b573058184/spring-boot-sql-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-sql/4.2.1/9ffaa83d366bbae51e7d461b1977272b547db074/spring-boot-sql-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-transaction:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-transaction:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-transaction/4.2.0/3de77d71578ea7030c229da7b1cd35260bfb880d/spring-boot-transaction-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-transaction/4.2.1/d7e46d783e5c18df0322a42f2551684311855529/spring-boot-transaction-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework:spring-jdbc:7.1.0",
+      "name": "Gradle: org.springframework:spring-jdbc:7.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-jdbc/7.1.0/a8502b026866b690bdd2951a8dbeca4c4352ed66/spring-jdbc-7.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-jdbc/7.1.1/15f016d0be0aa0df7d148a874f8f69c891dcfba6/spring-jdbc-7.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-reactor:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-reactor:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-reactor/4.2.0/47423783dc5f1e42ae7339ff7fd7c0ee87d4d723/spring-boot-reactor-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-reactor/4.2.1/e8455f40005e1359452c6495b31a90ccac5e489a/spring-boot-reactor-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-webclient:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-webclient:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-webclient/4.2.0/fbd5d3915e2c425a3357a650cbdaaeca5cb3d311/spring-boot-webclient-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-webclient/4.2.1/5a8443fe75d609c6b4220deeaa8f842e12b8f1ea/spring-boot-webclient-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.projectreactor.netty:reactor-netty-http:1.4.0",
+      "name": "Gradle: io.projectreactor.netty:reactor-netty-http:1.4.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.projectreactor.netty/reactor-netty-http/1.4.0/d69c708c6e5b845b457b4be6d733c26160ec74b0/reactor-netty-http-1.4.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.projectreactor.netty/reactor-netty-http/1.4.1/7b151df8c42187bf863631793501422dfe17f113/reactor-netty-http-1.4.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-restclient:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-restclient:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-restclient/4.2.0/370b72692249dd81e8569526c701f4a627429c77/spring-boot-restclient-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-restclient/4.2.1/c9ebb32922467e9a6e8174e476f3fd83a048e2ac/spring-boot-restclient-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-retry:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-retry:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-retry/2.1.0/b0c72e9212dd31e15bab9eac807b6924304af7ab/spring-ai-autoconfigure-retry-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-retry/2.1.1/c11b0c5535d9665f8f29e4b03c03ed06a0bf2812/spring-ai-autoconfigure-retry-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-tool:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-tool:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-tool/2.1.0/1b2c905fb78aa6c937f8ad242bca7cdd334b5b82/spring-ai-autoconfigure-model-tool-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-tool/2.1.1/afe4ef223618c8835377c75f9881877cda7d4b4d/spring-ai-autoconfigure-model-tool-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-chat-observation:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-chat-observation:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-chat-observation/2.1.0/a091c4d96cffbd95892da959151824eb55bc64b3/spring-ai-autoconfigure-model-chat-observation-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-chat-observation/2.1.1/9b026546c0703d1eef26b7ece31994304d0c188f/spring-ai-autoconfigure-model-chat-observation-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-embedding-observation:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-embedding-observation:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-embedding-observation/2.1.0/fe0eb077406bc0126197f81afdcf81b20afb5f5/spring-ai-autoconfigure-model-embedding-observation-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-embedding-observation/2.1.1/2b101eef4ce29e61738708a6310b65c1a65ba018/spring-ai-autoconfigure-model-embedding-observation-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-decision-observation:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-decision-observation:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-decision-observation/2.1.0/e6fd8b967d8104e02d0df647eb3a7b029104f49a/spring-ai-autoconfigure-model-decision-observation-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-decision-observation/2.1.1/6575aae161b0420323abd915ddd041f6e0a89aec/spring-ai-autoconfigure-model-decision-observation-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-model:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-model:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-model/2.1.0/87824a1fa3f10762260095b8dbc24fcf287ccf08/spring-ai-model-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-model/2.1.1/fc476d73b98b46d467d7d6562e555f118597d4e1/spring-ai-model-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-retry:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-retry:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-retry/2.1.0/8cd78934b352fcb7e9808fbf839c5ec3ebeca84e/spring-ai-retry-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-retry/2.1.1/ad2cff172b406195ce9792f64b7fcec162d687cd/spring-ai-retry-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework:spring-webflux:7.1.0",
+      "name": "Gradle: org.springframework:spring-webflux:7.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-webflux/7.1.0/3d6adeee4b828586e708a612932ed17ba79d61bf/spring-webflux-7.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-webflux/7.1.1/c03e9c99131ff20357ed1fa1cdf79e62c6a02d0b/spring-webflux-7.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-systemone:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-systemone:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-systemone/2.1.0/8eee83cc2cedaf6e115829a81b0f85bc7da1dcc7/spring-ai-systemone-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-systemone/2.1.1/2ad7c89113d01376cd982c58e118ea49fe67dd4a/spring-ai-systemone-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: tools.jackson.core:jackson-databind:3.1.8",
+      "name": "Gradle: tools.jackson.core:jackson-databind:3.1.9",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/tools.jackson.core/jackson-databind/3.1.8/57f38eece00f227b26916130502ec4082c1b87a5/jackson-databind-3.1.8.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/tools.jackson.core/jackson-databind/3.1.9/1eb65f32d990b1c513a70f188b3e7a6a859f6fff/jackson-databind-3.1.9.jar!/"
       ],
       "properties": {}
     },
@@ -505,16 +505,16 @@
       "properties": {}
     },
     {
-      "name": "Gradle: io.projectreactor:reactor-core:3.9.0",
+      "name": "Gradle: io.projectreactor:reactor-core:3.9.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.projectreactor/reactor-core/3.9.0/f64968d95a1b8d16a747f11b4d12f4ff8a86d976/reactor-core-3.9.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.projectreactor/reactor-core/3.9.1/27ce0051fd5ecc2758ff5c78382bfe9c403729ff/reactor-core-3.9.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework:spring-context:7.1.0",
+      "name": "Gradle: org.springframework:spring-context:7.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-context/7.1.0/c9fd44e5ecf760e26624e06f5b9cfe7a81fc8eee/spring-context-7.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-context/7.1.1/b2e17d50e34e167640a659af8298fc76e7722467/spring-context-7.1.1.jar!/"
       ],
       "properties": {}
     },
@@ -533,16 +533,16 @@
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-image-observation:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-image-observation:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-image-observation/2.1.0/a1e94461f67525e20f9a9f264ae755ce6e74a784/spring-ai-autoconfigure-model-image-observation-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-image-observation/2.1.1/a83dd1543f2fd38d67dab991d4b7a575f4df0f48/spring-ai-autoconfigure-model-image-observation-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-audio-observation:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-autoconfigure-model-audio-observation:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-audio-observation/2.1.0/db43ac2d29d4542fc573e31816b7a003e5edc39a/spring-ai-autoconfigure-model-audio-observation-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-autoconfigure-model-audio-observation/2.1.1/19ad14afed4a6f17614c18d25b46bee9124a33cf/spring-ai-autoconfigure-model-audio-observation-2.1.1.jar!/"
       ],
       "properties": {}
     },
@@ -561,9 +561,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: io.micrometer:micrometer-core:1.18.0",
+      "name": "Gradle: io.micrometer:micrometer-core:1.18.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-core/1.18.0/8a436a02ebb920416e78610d9960010e18269fb1/micrometer-core-1.18.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-core/1.18.1/aed52434d770cda30cd090a2a0d3cebd51c50361/micrometer-core-1.18.1.jar!/"
       ],
       "properties": {}
     },
@@ -575,9 +575,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework:spring-context-support:7.1.0",
+      "name": "Gradle: org.springframework:spring-context-support:7.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-context-support/7.1.0/c41920e3025a32a724d2cde013cd9b5bf0935d6d/spring-context-support-7.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-context-support/7.1.1/239e94ee2801859cb30aca8c717790c2607485c1/spring-context-support-7.1.1.jar!/"
       ],
       "properties": {}
     },
@@ -673,9 +673,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: ch.qos.logback:logback-classic:1.6.6",
+      "name": "Gradle: ch.qos.logback:logback-classic:1.6.8",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/ch.qos.logback/logback-classic/1.6.6/f15ab9bd8e49bc9ee3a0a8f12396721b5c064a40/logback-classic-1.6.6.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/ch.qos.logback/logback-classic/1.6.8/82b25e3c4cedddf7449a94f5a981a8e0aa9bf055/logback-classic-1.6.8.jar!/"
       ],
       "properties": {}
     },
@@ -694,156 +694,156 @@
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-web-server:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-web-server:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-web-server/4.2.0/92b1010456653644bdbb018b44413c77138a9b8e/spring-boot-web-server-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-web-server/4.2.1/2b55677900200d94815c2857a745eedfda4517c/spring-boot-web-server-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.apache.tomcat.embed:tomcat-embed-core:11.0.27",
+      "name": "Gradle: org.apache.tomcat.embed:tomcat-embed-core:11.0.30",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.apache.tomcat.embed/tomcat-embed-core/11.0.27/30cc98777f843d290bbca645f15c54864cc64491/tomcat-embed-core-11.0.27.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.apache.tomcat.embed/tomcat-embed-core/11.0.30/f67c05680e2844c427c2a23bc190116140b8b2a7/tomcat-embed-core-11.0.30.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.apache.tomcat.embed:tomcat-embed-el:11.0.27",
+      "name": "Gradle: org.apache.tomcat.embed:tomcat-embed-el:11.0.30",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.apache.tomcat.embed/tomcat-embed-el/11.0.27/349ae4673953057dc8d0f51f17e5cf7088cca660/tomcat-embed-el-11.0.27.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.apache.tomcat.embed/tomcat-embed-el/11.0.30/a2787afe7237920601fa5214b360adc1fa9306a3/tomcat-embed-el-11.0.30.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.apache.tomcat.embed:tomcat-embed-websocket:11.0.27",
+      "name": "Gradle: org.apache.tomcat.embed:tomcat-embed-websocket:11.0.30",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.apache.tomcat.embed/tomcat-embed-websocket/11.0.27/f94e1b5ad075e0a8d47aa8fe9c9d8d842eb1d67e/tomcat-embed-websocket-11.0.27.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.apache.tomcat.embed/tomcat-embed-websocket/11.0.30/fa0908856b9e9847de10ff954d4b8c34cb0b6997/tomcat-embed-websocket-11.0.30.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework:spring-core:7.1.0",
+      "name": "Gradle: org.springframework:spring-core:7.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-core/7.1.0/6afb11683c0a61d7ab6320e9e5cedcd37a9d5735/spring-core-7.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-core/7.1.1/6051b9cca59832a431fed1410c726d3c9e407bc0/spring-core-7.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework:spring-beans:7.1.0",
+      "name": "Gradle: org.springframework:spring-beans:7.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-beans/7.1.0/ebb6c6f0bc3f4e0284ffd6742a19a2763fcfc354/spring-beans-7.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-beans/7.1.1/b45cfef7885d215d03c3dc9f67b9b0daabd47035/spring-beans-7.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.micrometer:micrometer-observation:1.18.0",
+      "name": "Gradle: io.micrometer:micrometer-observation:1.18.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-observation/1.18.0/4931c0535b7c5b4da3f6f07ffb8bae52b2146cf6/micrometer-observation-1.18.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-observation/1.18.1/48fc59aff0af24dd99946e0d4c2e227c0a80c4a5/micrometer-observation-1.18.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework:spring-aop:7.1.0",
+      "name": "Gradle: org.springframework:spring-aop:7.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-aop/7.1.0/a582ee9ecba09a0cda76f2ab71de8ea0f70614a8/spring-aop-7.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-aop/7.1.1/9da6f74d56449bb88fda882c77f6ee7949e2e86d/spring-aop-7.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework:spring-expression:7.1.0",
+      "name": "Gradle: org.springframework:spring-expression:7.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-expression/7.1.0/761bfe8c794fed99970d2f5b2d0d126e07ce4147/spring-expression-7.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-expression/7.1.1/18a5d1c7769b6ddceb2ccc73e50aeb106c55fc4d/spring-expression-7.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-persistence:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-persistence:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-persistence/4.2.0/ff39eb86613aa61a3070b444d87d9c16aa94abb9/spring-boot-persistence-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-persistence/4.2.1/ee6d2bfc63cbeda9bae13283636765f70b5f03a2/spring-boot-persistence-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework:spring-tx:7.1.0",
+      "name": "Gradle: org.springframework:spring-tx:7.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-tx/7.1.0/f73e0f6d6e6c7296de01939c002f8214e837cb91/spring-tx-7.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-tx/7.1.1/deb7857cc117a2627c7ccbebddea847766b46d65/spring-tx-7.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-http-client:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-http-client:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-http-client/4.2.0/daa2cd34ae0a52eea0fec362ceb32bcea5187924/spring-boot-http-client-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-http-client/4.2.1/ecc62be1ea2e840c607672fe9d9854b97ea76d89/spring-boot-http-client-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-codec-http:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-codec-http:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http/4.2.20.Final/2d7b07f88c991d0bd30755afe367fe1bd8610b7d/netty-codec-http-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http/4.2.22.Final/56b8f531ca2bf89512c93d029b2d5d66742e05c4/netty-codec-http-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-codec-http2:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-codec-http2:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http2/4.2.20.Final/1f4843426ecea666d875d64f37af8456566d2d9a/netty-codec-http2-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http2/4.2.22.Final/e1768a762fd1991817da8e4a598c002b38e37a0d/netty-codec-http2-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-codec-http3:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-codec-http3:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http3/4.2.20.Final/55c951c513e725d0e8906dce474001230fe3d49f/netty-codec-http3-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-http3/4.2.22.Final/61455e0a547aa799673f90ad8500b0a5ef35cbac/netty-codec-http3-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-resolver-dns:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-resolver-dns:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns/4.2.20.Final/a0982f800ba0e3692f0ebc06caaa261b211c5fb7/netty-resolver-dns-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns/4.2.22.Final/474a391dd230a7e1b056b16123b028efb04326aa/netty-resolver-dns-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-resolver-dns-native-macos:osx-x86_64:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-resolver-dns-native-macos:osx-x86_64:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-native-macos/4.2.20.Final/c5ad8906725032a1b9097206b0dbedce87d6d650/netty-resolver-dns-native-macos-4.2.20.Final-osx-x86_64.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-native-macos/4.2.22.Final/c15e4e117904faa78173508dc4bdfcc1393af634/netty-resolver-dns-native-macos-4.2.22.Final-osx-x86_64.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-transport-native-epoll:linux-x86_64:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-transport-native-epoll:linux-x86_64:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.2.20.Final/41ae67bc15aaa4c063e5c40d577a5de796347601/netty-transport-native-epoll-4.2.20.Final-linux-x86_64.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.2.22.Final/390a809fb46f86e01909271861f5ee26e1bc95f7/netty-transport-native-epoll-4.2.22.Final-linux-x86_64.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.projectreactor.netty:reactor-netty-core:1.4.0",
+      "name": "Gradle: io.projectreactor.netty:reactor-netty-core:1.4.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.projectreactor.netty/reactor-netty-core/1.4.0/4e9ff3fbd94793a7c1022d0a236e7f841c2bcf97/reactor-netty-core-1.4.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.projectreactor.netty/reactor-netty-core/1.4.1/ccadb0a66d19985e0eb943c99e93ecad865b6ebc/reactor-netty-core-1.4.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-commons:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-commons:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-commons/2.1.0/bb7fdbab7c1d4d7691f6311ffb1a72453765d039/spring-ai-commons-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-commons/2.1.1/a6ca459378c284b858be9840826695528e6d3c82/spring-ai-commons-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.ai:spring-ai-template-st:2.1.0",
+      "name": "Gradle: org.springframework.ai:spring-ai-template-st:2.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-template-st/2.1.0/f84365f3b8fc54830e0f3a5a2113b2e25398c564/spring-ai-template-st-2.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.ai/spring-ai-template-st/2.1.1/1e667a8307a12a0fd0d39dc45e68363ab65061e7/spring-ai-template-st-2.1.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework:spring-messaging:7.1.0",
+      "name": "Gradle: org.springframework:spring-messaging:7.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-messaging/7.1.0/7edc58d7bb96b1ef0080bf81723eec63d723365b/spring-messaging-7.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-messaging/7.1.1/84b47153c3bf704dd21a99ba85b4c56570828b43/spring-messaging-7.1.1.jar!/"
       ],
       "properties": {}
     },
@@ -869,9 +869,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: tools.jackson.core:jackson-core:3.1.8",
+      "name": "Gradle: tools.jackson.core:jackson-core:3.1.9",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/tools.jackson.core/jackson-core/3.1.8/7d15ed4f722805d4d1413b9537b2f86ab76178a9/jackson-core-3.1.8.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/tools.jackson.core/jackson-core/3.1.9/58b83397c97778a3b80c4c021d8fdcd4aca826d4/jackson-core-3.1.9.jar!/"
       ],
       "properties": {}
     },
@@ -897,16 +897,16 @@
       "properties": {}
     },
     {
-      "name": "Gradle: com.fasterxml.jackson.core:jackson-core:2.21.8",
+      "name": "Gradle: com.fasterxml.jackson.core:jackson-core:2.21.9",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-core/2.21.8/6343fa08a059a4f5afa7411c8c04652f2880d69b/jackson-core-2.21.8.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-core/2.21.9/b43011ab1aed25a52492fb1a5934dba560199b27/jackson-core-2.21.9.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: com.fasterxml.jackson.core:jackson-databind:2.21.8",
+      "name": "Gradle: com.fasterxml.jackson.core:jackson-databind:2.21.9",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-databind/2.21.8/c3ebe92d2efdba6ebf85d0eaa05a3a1724dab67e/jackson-databind-2.21.8.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.core/jackson-databind/2.21.9/ced10c34729d4bcebbaa152948c0b7097d905c51/jackson-databind-2.21.9.jar!/"
       ],
       "properties": {}
     },
@@ -925,9 +925,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: io.micrometer:micrometer-commons:1.18.0",
+      "name": "Gradle: io.micrometer:micrometer-commons:1.18.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-commons/1.18.0/bbc61093f157420ad19075123cd1cf32ddae1bc5/micrometer-commons-1.18.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.micrometer/micrometer-commons/1.18.1/fad29e6fee93aeaae13d44b877e2750316fe1ce2/micrometer-commons-1.18.1.jar!/"
       ],
       "properties": {}
     },
@@ -939,9 +939,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: ch.qos.logback:logback-core:1.6.6",
+      "name": "Gradle: ch.qos.logback:logback-core:1.6.8",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/ch.qos.logback/logback-core/1.6.6/c0e91a311875ae18be99cc74c2a0218d15391184/logback-core-1.6.6.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/ch.qos.logback/logback-core/1.6.8/94ee3132bae45be37709d0d563d7b5a4abd86428/logback-core-1.6.8.jar!/"
       ],
       "properties": {}
     },
@@ -974,93 +974,93 @@
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-common:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-common:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.2.20.Final/e87b2bbdc7b7ebcb59ab5c29576e40a423e0661b/netty-common-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.2.22.Final/63cdac8de24cdd949b7afc53a25fc43d7fed8fbb/netty-common-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-buffer:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-buffer:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-buffer/4.2.20.Final/12d223b605fe08ec593750fd25115297c4f3418a/netty-buffer-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-buffer/4.2.22.Final/e643e56df11c55eb9b3d48aba40db99dd0ca6a23/netty-buffer-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-transport:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-transport:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-transport/4.2.20.Final/f4e01e4208b3799ef7f83c826c15fb9b3648c589/netty-transport-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-transport/4.2.22.Final/a44b4e760d903af3e12da45f718118b7699d751/netty-transport-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-codec-base:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-codec-base:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-base/4.2.20.Final/2a1724e0645dc4a99e7d9dfc989d596b93d2492b/netty-codec-base-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-base/4.2.22.Final/8c3abc382b3eca86eb39e8e313a287f10321817e/netty-codec-base-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-codec-compression:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-codec-compression:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-compression/4.2.20.Final/921bf1c5e238dbfd54d19d344a3ef253080d2a66/netty-codec-compression-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-compression/4.2.22.Final/eefdc98e6cddb666956e65e693a09cee5111ccb8/netty-codec-compression-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-handler:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-handler:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-handler/4.2.20.Final/937cf68d314ea0edbf077643a3db42988e872f87/netty-handler-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-handler/4.2.22.Final/e333bab890e9a2fdbd2b780e4b1f7ce8250d8e3c/netty-handler-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-codec-classes-quic:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-codec-classes-quic:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-classes-quic/4.2.20.Final/a9b3eb06737a2f7a1f0ea931c3f358cd7000bfc3/netty-codec-classes-quic-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-classes-quic/4.2.22.Final/490ece87ff3c35844f38c0a5a4ac1ce75f84e7f2/netty-codec-classes-quic-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-resolver:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-resolver:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-resolver/4.2.20.Final/c4305893023f9705eb85db85be3c65149666c004/netty-resolver-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-resolver/4.2.22.Final/4b07eb24aa0b9cdf04c751648dbefb9ee9a81e50/netty-resolver-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-codec-dns:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-codec-dns:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-dns/4.2.20.Final/e1c7d0cad4edbb2edbe2533731552cac002e4e17/netty-codec-dns-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-dns/4.2.22.Final/6f98fce6e3bdc15657828f3706771303dc55aa2e/netty-codec-dns-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-resolver-dns-classes-macos:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-resolver-dns-classes-macos:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-classes-macos/4.2.20.Final/2dc8a9d68663fd928f8d22b72b009017424970a/netty-resolver-dns-classes-macos-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-resolver-dns-classes-macos/4.2.22.Final/594042e83386e402c164bb1e196f7ea739d771ef/netty-resolver-dns-classes-macos-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-transport-native-unix-common:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-transport-native-unix-common:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-unix-common/4.2.20.Final/34e59d72bab77ba8fc1ff899a267d52ccb4e3312/netty-transport-native-unix-common-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-unix-common/4.2.22.Final/b088b42ec8f9e45a7cdf5a6dc9da4e7f1ba03f95/netty-transport-native-unix-common-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-transport-classes-epoll:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-transport-classes-epoll:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-transport-classes-epoll/4.2.20.Final/761bf2ef949b0cd7cbcb6b3ef52851bbef67c21e/netty-transport-classes-epoll-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-transport-classes-epoll/4.2.22.Final/c4ab8869b7cee5cad9a79697d82c7f2b822f2669/netty-transport-classes-epoll-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-handler-proxy:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-handler-proxy:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-handler-proxy/4.2.20.Final/2c661a4b757d2961986451ebec88badc2d226c8a/netty-handler-proxy-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-handler-proxy/4.2.22.Final/28760c21c2cca9fcd3b83c6927724d928ee3e2e3/netty-handler-proxy-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
@@ -1100,9 +1100,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-codec-socks:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-codec-socks:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-socks/4.2.20.Final/2f06f8e7b4ce860de4114f73f23422118d985f3/netty-codec-socks-4.2.20.Final.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-socks/4.2.22.Final/bd9c14c9018d176022d80384d0a940321aea07d7/netty-codec-socks-4.2.22.Final.jar!/"
       ],
       "properties": {}
     },
@@ -1114,16 +1114,16 @@
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-devtools:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-devtools:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-devtools/4.2.0/c3caec96e618313209e40fb454371f36e9ad7b1a/spring-boot-devtools-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-devtools/4.2.1/8631c327dc160d55a8051a45fd318011be48b3c8/spring-boot-devtools-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.xerial:sqlite-jdbc:3.54.1.0",
+      "name": "Gradle: org.xerial:sqlite-jdbc:3.55.0.0",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.xerial/sqlite-jdbc/3.54.1.0/b74a59de3ae1dbab7c550fe7c46099980261a676/sqlite-jdbc-3.54.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.xerial/sqlite-jdbc/3.55.0.0/d736fb889f08bd9c0fd66154dc45f3609e41e710/sqlite-jdbc-3.55.0.0.jar!/"
       ],
       "properties": {}
     },
@@ -1135,30 +1135,30 @@
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-http-codec:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-http-codec:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-http-codec/4.2.0/4d00d441850e60185c2e2c80b8d85c9b689b1101/spring-boot-http-codec-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-http-codec/4.2.1/3329bbb24bb3903c11e93b8b3cd589f2314f87d2/spring-boot-http-codec-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.21.8",
+      "name": "Gradle: com.fasterxml.jackson.datatype:jackson-datatype-jdk8:2.21.9",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.datatype/jackson-datatype-jdk8/2.21.8/94e6bb262386740b65d2c92d6f5fad5b09eb0ddd/jackson-datatype-jdk8-2.21.8.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.datatype/jackson-datatype-jdk8/2.21.9/153084eb70b74d8144811271076625a3a58c568c/jackson-datatype-jdk8-2.21.9.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.21.8",
+      "name": "Gradle: com.fasterxml.jackson.datatype:jackson-datatype-jsr310:2.21.9",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/2.21.8/da8925687565c47bfb541830d353e5eec673f1e7/jackson-datatype-jsr310-2.21.8.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.datatype/jackson-datatype-jsr310/2.21.9/ed3e40e42499b805424e8c27057c8bfa776b156c/jackson-datatype-jsr310-2.21.9.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: com.fasterxml.jackson.module:jackson-module-kotlin:2.21.8",
+      "name": "Gradle: com.fasterxml.jackson.module:jackson-module-kotlin:2.21.9",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.module/jackson-module-kotlin/2.21.8/127a97aae9c14c8011a9c2ea1d7d2baf8b8cd819/jackson-module-kotlin-2.21.8.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.fasterxml.jackson.module/jackson-module-kotlin/2.21.9/825fcc4443ce027d3daeede5c1fe4ee6af9dbd05/jackson-module-kotlin-2.21.9.jar!/"
       ],
       "properties": {}
     },
@@ -1177,37 +1177,37 @@
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-codec-native-quic:linux-aarch_64:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-codec-native-quic:linux-aarch_64:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.20.Final/5ebaa7d31443687357b273a6c54942466580efe6/netty-codec-native-quic-4.2.20.Final-linux-aarch_64.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.22.Final/53126985ce63a4bc3164971c65b19798c8e7b49c/netty-codec-native-quic-4.2.22.Final-linux-aarch_64.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-codec-native-quic:linux-x86_64:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-codec-native-quic:linux-x86_64:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.20.Final/a238447a72ab794800ef0a8f3b28f23034c8acd8/netty-codec-native-quic-4.2.20.Final-linux-x86_64.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.22.Final/409495fc386a5b866123af6e4a1d8ef3c90fa3d2/netty-codec-native-quic-4.2.22.Final-linux-x86_64.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-codec-native-quic:osx-aarch_64:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-codec-native-quic:osx-aarch_64:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.20.Final/ec213775970010c84a06181ad6434c0dcb7b3b82/netty-codec-native-quic-4.2.20.Final-osx-aarch_64.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.22.Final/96ccd41a28bbd7147cac57435dfd57d7bc7578f5/netty-codec-native-quic-4.2.22.Final-osx-aarch_64.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-codec-native-quic:osx-x86_64:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-codec-native-quic:osx-x86_64:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.20.Final/5e3c528fb07e640c255b3829b96ee31e5484ef76/netty-codec-native-quic-4.2.20.Final-osx-x86_64.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.22.Final/b7ee6be9f3254578cba292608b85a9c591d1055d/netty-codec-native-quic-4.2.22.Final-osx-x86_64.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: io.netty:netty-codec-native-quic:windows-x86_64:4.2.20.Final",
+      "name": "Gradle: io.netty:netty-codec-native-quic:windows-x86_64:4.2.22.Final",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.20.Final/84555f91bf4e87395ac56c8a05fc1d7ec5de0aee/netty-codec-native-quic-4.2.20.Final-windows-x86_64.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/io.netty/netty-codec-native-quic/4.2.22.Final/fb7f1209344b02b7f1c0d10c53573754db8ab116/netty-codec-native-quic-4.2.22.Final-windows-x86_64.jar!/"
       ],
       "properties": {}
     },
@@ -1226,9 +1226,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-starter-test:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-starter-test:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-test/4.2.0/d897f3d4a965bf2f044ddabdfa7b03cc7d3b38c9/spring-boot-starter-test-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-starter-test/4.2.1/25827c8ab4c6320e4054cd367f480eb9b43a83c3/spring-boot-starter-test-4.2.1.jar!/"
       ],
       "properties": {}
     },
@@ -1240,16 +1240,16 @@
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-test:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-test:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-test/4.2.0/66533e901ec7b0b65b0d8615727c1fa90b3c4e03/spring-boot-test-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-test/4.2.1/206beb3a7b82848f221ef585336ab7cfbe8cc51f/spring-boot-test-4.2.1.jar!/"
       ],
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework.boot:spring-boot-test-autoconfigure:4.2.0",
+      "name": "Gradle: org.springframework.boot:spring-boot-test-autoconfigure:4.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-test-autoconfigure/4.2.0/376f0afccb1de328a3a9f0383c3f2efa4637834e/spring-boot-test-autoconfigure-4.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework.boot/spring-boot-test-autoconfigure/4.2.1/f4d763c9da314d7d6ddec177c87a4e446ced3beb/spring-boot-test-autoconfigure-4.2.1.jar!/"
       ],
       "properties": {}
     },
@@ -1317,9 +1317,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: org.springframework:spring-test:7.1.0",
+      "name": "Gradle: org.springframework:spring-test:7.1.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-test/7.1.0/82cf5b07885eb4f50b4fc41a7e372c8577339dc5/spring-test-7.1.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/org.springframework/spring-test/7.1.1/3e9b090553a24713a9496aa676fd888fdf5ed070/spring-test-7.1.1.jar!/"
       ],
       "properties": {}
     },
@@ -1436,16 +1436,9 @@
       "properties": {}
     },
     {
-      "name": "Gradle: com.google.http-client:google-http-client-test:2.2.0",
+      "name": "Gradle: com.google.http-client:google-http-client-test:2.2.1",
       "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.http-client/google-http-client-test/2.2.0/69aeb38e137ddfc3e1c248d21fa3fcc40cc38a45/google-http-client-test-2.2.0.jar!/"
-      ],
-      "properties": {}
-    },
-    {
-      "name": "Gradle: com.google.http-client:google-http-client:2.2.0",
-      "roots": [
-        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.http-client/google-http-client/2.2.0/8321c1af1e7c5ce9ffb243b9bbe90c56fa60de9d/google-http-client-2.2.0.jar!/"
+        "jar://$PROJECT_DIR$/../cache/gradle/caches/modules-2/files-2.1/com.google.http-client/google-http-client-test/2.2.1/bfc6860fbacbde9510faebf5a8fea2a88dd180f8/google-http-client-test-2.2.1.jar!/"
       ],
       "properties": {}
     }
